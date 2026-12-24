@@ -2,6 +2,8 @@
 
 The real 1993 Doom, turned into the weights of a chat model. While Doom runs, the model writes 75,000 to 110,000 tokens for every picture. A small trained net does the walking and shooting; an 8B language model picks the targets, does what you tell it and talks back, aloud. You hold a key and talk to it, or you type. This is the version for PCs with AMD parts only: no NVIDIA card, no CUDA.
 
+**See it run:** [YouTube](https://youtu.be/45OcvjqTjXI), [BoTTube](https://bottube.ai/watch/Zes7k1mK2Jr).
+
 It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at about 60 pictures a second, and she is on her way about a tenth of a second after you have told her something.
 
 ## What runs where
