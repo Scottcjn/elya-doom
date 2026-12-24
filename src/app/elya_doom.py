@@ -1228,7 +1228,7 @@ class App:
             self.text("listening... let go of F8 when you're done", 12, H + 104, RED)
         elif self.typing is not None:
             self.text("> " + self.typing + ("_" if t % 1 < .5 else " "), 12, H + 104, GOLD)
-        self.text("hold F8 and talk, or type   F12 you play   F11 thinking" if self.who == "elya" else "F12 give her the controls  T talk", W - 474, H + 106, DIM)
+        self.text(("hold F8 and talk, or type" if self.ears and self.ears.ok else "type, and press Enter    ") + "   F12 you play   F11 thinking" if self.who == "elya" else "F12 give her the controls  T talk", W - 474, H + 106, DIM)
         pygame.display.flip()
         if self.air or t - self.watched < 3:
             self.shot, self.shot_t = ((W + PANEL, H + CHAT), pygame.image.tobytes(s, "RGB")), t

@@ -21,8 +21,9 @@ import threading
 import time
 
 os.environ.setdefault("ORT_DISABLE_TELEMETRY", "1")  # onnxruntime reports to Microsoft unless told not to
-BIG = os.environ.get("EARS_HOME", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "build", "ears"))  # the recognizer for the processor: may be a link to a bigger disk
-PY = {"gpu": os.path.expanduser("~/elya-live/venv-asr/bin/python"), "cpu": f"{BIG}/venv-ears/bin/python"}
+BUILD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "build")
+BIG = os.environ.get("EARS_HOME", os.path.join(BUILD, "ears"))  # the recognizer for the processor: may be a link to a bigger disk
+PY = {"gpu": os.path.expanduser("~/elya-live/venv-asr/bin/python"), "cpu": next((p for p in (f"{BIG}/venv-ears/bin/python", f"{BUILD}/venv/bin/python3") if os.path.exists(p)), "")}
 WHISPER = os.path.expanduser("~/.cache/huggingface/hub/models--Systran--faster-whisper-small.en/snapshots/*/")
 PARAKEET = f"{BIG}/ears-models/sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8"
 RATE, ROOM = 16000, 600  # samples a second; MB that must be free on the card
@@ -265,7 +266,7 @@ class Ears:
 
     def __init__(self):
         want = os.environ.get("EARS") or ("gpu cpu" if os.path.exists("/dev/nvidia0") else "cpu")
-        self.names = [n for n in want.split() if os.path.exists(PY.get(n, ""))]
+        self.names = [n for n in want.split() if os.path.exists(PY.get(n, "")) and (n != "cpu" or os.path.isdir(PARAKEET))]
         self.ok, self.ready, self.rec, self.fed, self.over, self.p, self.engine = bool(self.names), False, False, False, False, None, None
         self.out, self.waiting = queue.Queue(), collections.deque()
         if self.ok:
@@ -332,5 +333,18 @@ class Ears:
             self.p.kill()
 
 
+def try_out(name, path):
+    """What it understands in a recording (16 kHz, one channel); nothing if this computer cannot do it. For amd/setup.sh."""
+    global np
+    import wave
+    import numpy as np
+    C.CDLL("libpulse.so.0")  # without it there is no microphone
+    with wave.open(path) as w:
+        a, sp = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768, Speech()
+    sp.start()
+    sp.go_on(a)
+    print(tidy({"gpu": Whisper, "cpu": Parakeet}[name]()(a)) if sp.long else "")
+
+
 if __name__ == "__main__":
-    worker(sys.argv[1])
+    try_out(*sys.argv[1:]) if len(sys.argv) > 2 else worker(sys.argv[1])

@@ -7,11 +7,12 @@
 # llama.cpp with ROCm (1.3 GB to fetch, 2 GB unpacked) goes to build/rocm, or to $ROCM_DIR.
 # Doom goes into a copy of your chat model. APART=1 saves that copy: each is then read from its own file.
 # Her voice comes along (Kokoro, on the processor, 0.5 GB). VOICE=0 leaves it out: then she talks in subtitles.
+# So do her ears (hold F8 and talk; on the processor as well, 0.2 GB). EARS=0 leaves them out: then you type.
 # BUILD_ONLY=1 stops before anything runs on the Radeon.
 set -euo pipefail
 die() { printf '%s\n' "$@" >&2; exit 1; }
 room() { [ "$(df --output=avail -BG "$1" | tr -dc '0-9\n' | tail -1)" -ge "$2" ] || die "Not enough room in $1: this needs $2 GB."; }
-[ $# -ge 2 ] || die "$(sed -n '2,10s/^# \{0,1\}//p' "$0")"
+[ $# -ge 2 ] || die "$(sed -n '2,11s/^# \{0,1\}//p' "$0")"
 wad=$(realpath -e "$1") gguf=$(realpath -e "$2")
 shift 2
 cd "$(dirname "$0")/.."
@@ -112,24 +113,26 @@ if [ "$(cat build/amd.ok 2> /dev/null)" != "$want" ]; then
 fi
 [ -z "${APART:-}" ] || set -- --doom "$PWD/build/doom.safetensors" "$@"
 
-# Her voice. Nothing about it is worth stopping for.
-export ORT_DISABLE_TELEMETRY=1 # onnxruntime, which computes it, reports to Microsoft unless told not to
+# Her voice and her ears. Nothing about them is worth stopping for.
+export ORT_DISABLE_TELEMETRY=1 # onnxruntime, which computes both, reports to Microsoft unless told not to
+fetch() { # CHECKSUM FILE URL: prints why not, if it did not come through. Half a file is continued next time
+    local name=${2##*/}
+    fine() { echo "$1  $2" | sha256sum -c > /dev/null 2>&1; }
+    ! fine "$1" "$2" || return 0
+    [ ! -e "$2.wrong" ] || { echo "$name came with a wrong checksum, delete ${2%/*} to try again"; return; }
+    fine "$1" "$2.part" || curl -fL -C - --retry 5 -o "$2.part" "$3" || { [ $? != 22 ] || rm -f "$2.part"; echo "$name did not come through"; return; }
+    fine "$1" "$2.part" || { rm "$2.part"; touch "$2.wrong"; echo "$name came with a wrong checksum, delete ${2%/*} to try again"; return; }
+    mv "$2.part" "$2"
+}
 voice() { # prints why not, if it cannot be
-    local k=build/kokoro sum name
+    local k=build/kokoro from=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1 why
     [ ! $k/.ok -nt build/venv/pyvenv.cfg ] || return 0
     mkdir -p $k
     (room $k 2) 2>&1 || return 0
     build/venv/bin/python3 -m pip install -q --ignore-requires-python kokoro-onnx==0.6.1 > $k/log 2>&1 || { echo "pip could not install kokoro-onnx, see $k/log"; return; }
-    fine() { echo "$sum  $1" | sha256sum -c > /dev/null 2>&1; }
-    while read -r sum name; do
-        ! fine $k/$name || continue
-        [ ! -e $k/$name.wrong ] || { echo "$name came with a wrong checksum, delete $k to try again"; return; }
-        fine $k/$name.part || curl -fL -C - --retry 5 -o $k/$name.part "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/$name" ||
-            { [ $? != 22 ] || rm -f $k/$name.part; echo "$name did not come through"; return; } # half a file is continued next time
-        fine $k/$name.part || { rm $k/$name.part; touch $k/$name.wrong; echo "$name came with a wrong checksum, delete $k to try again"; return; }
-        mv $k/$name.part $k/$name
-    done <<< "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d voices-v1.0.bin
-beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a kokoro-v1.0.onnx"
+    why=$(fetch bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d $k/voices-v1.0.bin $from/voices-v1.0.bin)
+    [ -n "$why" ] || why=$(fetch beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a $k/kokoro-v1.0.onnx $from/kokoro-v1.0.onnx)
+    [ -z "$why" ] || { echo "$why"; return; }
     [ "$(echo "Good evening." | timeout 60 build/venv/bin/python3 src/app/voice.py 2>> $k/log | wc -c)" -gt 10000 ] || { echo "it makes no sound on this PC, see $k/log"; return; }
     touch $k/.ok
 }
@@ -137,6 +140,25 @@ why=
 [ "${VOICE:-1}" = 0 ] || why=$(voice)
 [ -z "$why" ] || echo "She talks in subtitles this time. Her voice: ${why%.}. (VOICE=0 leaves it out.)"
 [ "${VOICE:-1}" != 0 ] && [ -z "$why" ] || set -- --quiet "$@"
+ears() { # the same for her ears
+    local e=build/ears m=sherpa-onnx-nemo-parakeet_tdt_transducer_110m-en-36000-int8 why
+    [ ! $e/.ok -nt build/venv/pyvenv.cfg ] || return 0
+    mkdir -p $e/ears-models
+    (room $e 1) 2>&1 || return 0
+    python3 -c "import ctypes; ctypes.CDLL('libpulse.so.0')" 2> /dev/null || { echo "there is no libpulse here (Ubuntu, Debian: sudo apt install libpulse0)"; return; }
+    build/venv/bin/python3 -m pip install -q sherpa-onnx==2.0.4 onnxruntime > $e/log 2>&1 || { echo "pip could not install sherpa-onnx, see $e/log"; return; }
+    why=$(fetch 4cbf549b8326f60f80f2536d9eefeb450a9abe83365a098031c89719f1be17d2 $e/ears-models/silero_vad_v6.onnx https://raw.githubusercontent.com/SYSTRAN/faster-whisper/v1.2.1/faster_whisper/assets/silero_vad_v6.onnx)
+    if [ -z "$why" ] && [ ! -f $e/ears-models/$m/tokens.txt ]; then
+        why=$(fetch f628312e9fdf8686374cb01a69425c41732529d540860311f16f37cbc32cfe9b $e/$m.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$m.tar.bz2)
+        [ -n "$why" ] || { python3 -c "import sys, tarfile; tarfile.open(sys.argv[1]).extractall(sys.argv[2], filter='data')" $e/$m.tar.bz2 $e/ears-models 2>> $e/log && rm $e/$m.tar.bz2; } || why="$m.tar.bz2 does not unpack, see $e/log"
+    fi
+    [ -z "$why" ] || { echo "$why"; return; }
+    [ -n "$(timeout 60 build/venv/bin/python3 src/app/ears.py cpu $e/ears-models/$m/test_wavs/0.wav 2>> $e/log)" ] || { echo "they understand nothing on this PC, see $e/log"; return; }
+    touch $e/.ok
+}
+why=
+[ "${EARS:-1}" = 0 ] || why=$(ears)
+[ -z "$why" ] || echo "You type this time. Her ears: ${why%.}. (EARS=0 leaves them out.)"
 [ -z "${BUILD_ONLY:-}" ] || { echo "Ready. Nothing ran on the Radeon. The same line without BUILD_ONLY starts the game."; exit; }
 
 # From here on the Radeon works.

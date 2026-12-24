@@ -119,8 +119,10 @@ A language model that decides while something faster acts is not our idea either
 | typed orders understood | 684 of 696: 232 sentences she had not been trained on, in three situations each (`src/check/order_test.py`) |
 | from the order to her move | 0.06 s typically, 0.17 s at most while she is in a level (50 orders in 23 minutes of play on the Radeon PC) |
 | from the order to her voice | 0.8 s typically |
+| spoken orders that came through with every word that matters | 121 of 144: 92% of the clean ones, 58% when the noise was nearly as loud as the voice (`src/check/ears_test.py`, twelve synthetic voices) |
+| from letting go of the key to the words | 0.06 s at most, on four threads of the Ryzen 9 7900X |
 
-The sentences, for training and for the test, were written by language models, not by an audience.
+The sentences, for training and for the test, were written by language models, not by an audience. The two small recognizers for speech, Whisper and Parakeet, are not our work.
 
 ## What this is not
 

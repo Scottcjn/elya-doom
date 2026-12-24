@@ -1,6 +1,6 @@
 # Elya, with Doom inside, on an all-AMD PC
 
-The real 1993 Doom, turned into the weights of a chat model. While Doom runs, the model writes 75,000 to 110,000 tokens for every picture. A small trained net does the walking and shooting; an 8B language model picks the targets, does what you tell it and talks back, aloud. This is the version for PCs with AMD parts only: no NVIDIA card, no CUDA.
+The real 1993 Doom, turned into the weights of a chat model. While Doom runs, the model writes 75,000 to 110,000 tokens for every picture. A small trained net does the walking and shooting; an 8B language model picks the targets, does what you tell it and talks back, aloud. You hold a key and talk to it, or you type. This is the version for PCs with AMD parts only: no NVIDIA card, no CUDA.
 
 It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at about 60 pictures a second, and she is on her way about a tenth of a second after you have told her something.
 
@@ -12,6 +12,7 @@ It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at
 | her reflexes | the processor | a small net, 17 decisions a second |
 | her language half, 8B | the Radeon, through ROCm | llama.cpp b1416, with AMD's ROCm packed inside: nothing to install |
 | her voice | the processor | a small speech model, busy only while she makes a sentence |
+| her ears | the processor | a small speech recognizer, busy only while you hold the key |
 
 ## What you need
 
@@ -21,7 +22,8 @@ It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at
 - **Your own `doom1.wad`**, the data of the shareware game. We do not ship or download it. The full games do not fit.
 - **Your own chat model** as a GGUF file: a Llama-3 8B that was trained on ChatML (Hermes, for example). We only tried ours, 4.9 GB at Q4_K_M.
 - **These packages:** `clang lld g++ git curl python3`, with clang 18 or newer (Ubuntu 22.04 and Debian 12 have 14). clang and lld are only there to compile Doom's source code; with a finished `build/doom.elf` you can do without both. Worth having as well: `fonts-ebgaramond-extra`, for the lettering between the levels. Without it a plainer font takes its place.
-- **Disk:** 4 GB for llama.cpp with ROCm while it unpacks (2 afterwards), then the size of your chat model and 2 GB more, because Doom goes into a copy of it. With `APART=1` there is no copy, and those 2 GB will do. Her voice takes half a GB more.
+- **Disk:** 4 GB for llama.cpp with ROCm while it unpacks (2 afterwards), then the size of your chat model and 2 GB more, because Doom goes into a copy of it. With `APART=1` there is no copy, and those 2 GB will do. Her voice takes half a GB more, her ears 0.2 GB.
+- **A microphone,** if you want to talk to her, and PulseAudio or PipeWire, which nearly every Linux desktop has. Without them you type.
 
 ## How to run it
 
@@ -30,7 +32,7 @@ It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at
 
 The first time it finds your Radeon, fetches the matching llama.cpp (1.3 GB) and checks its checksum, compiles Doom's source code into weights together with your WAD, builds the engine, adds Doom to a copy of your chat model, and fetches her voice. Then it asks before it tries the Radeon, and starts the game. It never needs root. Later the same line just starts the game, and so does `./elya-doom --elya`; after an update of this folder the long line first builds everything again.
 
-Then type what you want and press Enter: "grab that shotgun", "shoot the toaster", "find the exit". The panel at the bottom right shows what she is running on. Options for the game go at the end of the line; `./elya-doom --help` lists them. For a video of her (this needs `ffmpeg`, and about 1 MB for every second):
+Then hold F8 and say what you want, or type it and press Enter: "grab that shotgun", "shoot the toaster", "find the exit". The panel at the bottom right shows what she is running on. Options for the game go at the end of the line; `./elya-doom --help` lists them. For a video of her (this needs `ffmpeg`, and about 1 MB for every second):
 
     amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf  --record $PWD/show.mp4  --seconds 120  --say "@12 shoot the toaster"
 
@@ -39,11 +41,10 @@ Then type what you want and press Enter: "grab that shotgun", "shoot the toaster
 - `BUILD_ONLY=1 amd/setup.sh ...` stops before anything runs on the Radeon.
 - `APART=1 amd/setup.sh ...` makes no second copy of your chat model.
 - `VOICE=0 amd/setup.sh ...` leaves out her voice: she talks in subtitles.
+- `EARS=0 amd/setup.sh ...` leaves out her ears: you type.
 - `ROCM_DIR=/big/disk amd/setup.sh ...` puts llama.cpp somewhere else.
 - `LM_UBATCH=32 amd/setup.sh ...` gives the Radeon shorter jobs. (It is 64 tokens at a time if the Radeon draws your screen, otherwise 512.)
 - After `BUILD_ONLY=1` you can play yourself, without the Radeon: `./elya-doom --play --mute --doom $PWD/build/doom.safetensors`. She needs the Radeon: her goals come from her language half.
-
-Her hearing is not part of this folder: you type. The "hold F8 and talk" under the picture has nothing behind it here.
 
 ## Her voice
 
@@ -54,6 +55,15 @@ She speaks with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small ope
 - **How long you wait:** you hear her a quarter of a second after she has chosen her line. A long sentence takes longer: for the seven seconds in which she lists her hardware it was 1.2 s.
 - **If something about it fails,** `setup.sh` says so in one line and she plays on with subtitles. If it fails in the middle of a game, too.
 - The library that computes it, onnxruntime, reports to Microsoft that it is being used, unless it is told not to. `setup.sh` tells it not to.
+
+## Her ears
+
+Hold F8, talk, let go. The microphone is only open while you hold the key. What you say stays on your PC, and none of it is saved.
+
+- **What comes along:** Parakeet, a small speech recognizer by NVIDIA (110 million weights), in the form [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) made of it, and the Silero voice detector. 130 MB to fetch, 0.2 GB on the disk, checked against their checksums. English only.
+- **How quick it is:** it writes along while you talk. When you let go of the key, the text is there within 0.06 s. If you go quiet with the key still down, she does not even wait for that.
+- **How well it hears:** 121 of 144 spoken orders came through with every word that matters (84%). Those are 72 sentences, two of our twelve synthetic voices each, with an echo and noise added: 92% of the clean ones, 58% when the noise was nearly as loud as the voice. Coughs, claps and humming never became words. We have not heard a real person at a microphone on this PC yet.
+- **What it costs:** one and a half processor threads while you hold the key, nothing otherwise, and 0.3 GB of memory.
 
 ## Measured
 
@@ -67,6 +77,7 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 | from your order to her voice | 0.8 s, one in ten over 1.25 s | the 31 of those orders that did not interrupt her. After half a second she has chosen what to say, the rest is her voice. Asked about her hardware she takes about 2 s: it is a long sentence |
 | thinking of six lines at once | 0.35 s, one in ten over 0.48 s | she writes six answers side by side and says the best one. 50 times in those games; when none of the six is good enough, she thinks again |
 | orders she understands | 98%, 684 of 696 | 232 sentences she had never seen, in three situations each |
+| from letting go of F8 to the words | 0 to 0.06 s | 144 spoken orders, fed in where the microphone's sound would come. The whole way from your voice to her move we have only measured on our laptop, with these same ears: 0.11 s typically, 18 orders |
 | the Radeon | 32 to 35% busy, 51 to 55 watts | the driver's own counters, ten times a second, in those games |
 | the processor | 1.5 of its 24 threads, 1.6 GB of memory | the same games. The one without her voice: 1.25 threads and 1 GB |
 | the language half alone | reads 2,560 tokens a second, writes 61 | llama-bench, 512 tokens in and 128 out, average of three runs. In steps of 128 tokens it reads 2,169, in steps of 64 it reads 1,824. Six lines at once in the game's own engine: 211 tokens a second |
@@ -85,6 +96,7 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 
 - **"llama.cpp finds no graphics card"** on a Radeon that worked a minute ago, and `journalctl -k | grep PSP` says "PSP create ring failed": the driver puts a Radeon without a screen to sleep after 5 seconds, and it did not wake up. That happened to us once in 157 times, when a game started just as the card was falling asleep. Restart the PC. The kernel option `amdgpu.runpm=0` keeps it awake.
 - **"She talks in subtitles this time"**: the same line says what is wrong with her voice, and `build/kokoro/log` often says more. The next start tries again.
+- **"You type this time"**: the same line says what is wrong with her ears, and `build/ears/log` often says more. The next start tries again. If the red "listening" appears under the picture but nothing you say does, look which microphone your desktop has chosen, or name one with `EARS_MIC=`.
 - **"Her language half does not fit on the graphics card"**: something else has its memory; she needs about 6 GB. Close it, and she wakes up by herself within some seconds. Until then she plays on, without a word and without listening. Meanwhile llama.cpp complains in the terminal every few seconds: that is only her trying again.
 - **"The Radeon cannot open a work queue"**: your kernel does not get along with this ROCm. Use 6.17.9 or later, or 6.12.59 or later in the 6.12 series, on Ubuntu 6.17.0-14 or later. For gfx115x see [AMD's list](https://rocm.docs.amd.com/en/latest/reference/system-optimization/rdna3-5.html).
 - **"llama.cpp finds no graphics card: her language half runs on the processor"**: then she stays silent; in our test she made no decision in 170 seconds. ROCm also reads `CUDA_VISIBLE_DEVICES`, and set to nothing it hides the Radeon as well. `setup.sh` clears it; do the same if you start the game yourself.
@@ -92,4 +104,4 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 
 ## Whose work this is
 
-Doom's source code is under the GNU General Public License, version 2, and so is what we compiled from it: the weights that hold Doom. The files that `setup.sh` builds also contain data from your `doom1.wad`, so do not pass them on. llama.cpp and ROCm come with licences of their own. So does her voice: Kokoro's weights are under the Apache License 2.0, and eSpeak NG, which tells it how a word is pronounced, is under the GPL, version 3.
+Doom's source code is under the GNU General Public License, version 2, and so is what we compiled from it: the weights that hold Doom. The files that `setup.sh` builds also contain data from your `doom1.wad`, so do not pass them on. llama.cpp and ROCm come with licences of their own. So does her voice: Kokoro's weights are under the Apache License 2.0, and eSpeak NG, which tells it how a word is pronounced, is under the GPL, version 3. And so do her ears: [Parakeet](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m) is by NVIDIA, under CC BY 4.0, Silero VAD is under the MIT License, sherpa-onnx under the Apache License 2.0.

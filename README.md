@@ -1,6 +1,6 @@
 # Doom inside Elya
 
-The real 1993 Doom, compiled into the weights of a chat model that plays it herself, talks about it and takes your orders.
+The real 1993 Doom, compiled into the weights of a chat model that plays it herself, takes your orders, spoken or typed, and talks back out loud.
 
 ![Elya at work in her stables, on a Ryzen 9 7900X and a Radeon RX 9060 XT](amd/elya.jpg)
 
