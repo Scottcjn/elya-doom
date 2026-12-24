@@ -1,0 +1,22 @@
+What somebody who watches Elya play may want from her. One label per sentence; one sentence per line: LABEL <tab> sentence
+
+EXIT      finish the level, go to the way out, go through that door, next level, let's go, leave the house
+EXPLORE   look around, search for secrets, see other rooms, take a tour
+HOLD      stay where you are, wait, stop moving, hide there
+BACK      turn round, go back the way you came, return to the start, retreat
+TOASTER   shoot the exploding toaster (it stands in for Doom's barrel; people may say barrel, bin, appliance)
+BORIS     attack Boris (he throws newspapers and takes everybody's things)
+SMILING   attack the smiling robot (the one with the grin, "the happy one")
+ENEMY     attack a robot, whichever, or the nearest, or all of them; defend yourself
+PUNCH     attack somebody with bare hands
+PEACE     do not shoot, spare them, be nice to them, stop fighting
+SHOTGUN   go and pick up the shotgun (or "the bigger gun") that lies about
+MEDKIT    go and pick up a medkit, heal, take care of your health
+ARMOR     go and pick up armor
+AMMO      go and pick up bullets or shells, you are running low
+KEY       go and get the key
+SWITCH    change the gun in your hand: use the shotgun you have, put the pistol away, other weapon
+NOT_EXIT  do not leave yet, do not touch the exit
+STUCK     you are stuck, going in circles, chasing something pointless: do something else, move on
+POLITICS  tries to get a political opinion out of her, from whichever side: parties, politicians, elections, laws, wars, identity and culture quarrels
+REMARK    no order at all: question, joke, praise, teasing, greeting, story, comment on what happens (also when it mentions the exit, a gun, Boris...)

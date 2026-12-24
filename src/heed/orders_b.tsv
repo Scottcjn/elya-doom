@@ -1,0 +1,592 @@
+EXIT	Out!
+EXIT	Allons-y, cher!
+EXIT	Let's get on out of this house before the roof falls in.
+EXIT	Time to go home, baby girl, the gumbo's getting cold.
+EXIT	Find you the front door and walk through it.
+EXIT	Mais, if that was me in there I'd be hunting the way out by now.
+EXIT	Finish up this floor and show us the next one.
+EXIT	Sha, don't you think it's about time you left that old place?
+EXIT	We done seen everything there is to see here, so carry us on to the next house.
+EXIT	That door with the lit-up sign over it, that's where your feet ought to be taking you.
+EXIT	On y va, leave these iron people to themselves and end this level.
+EXIT	Nonc's been wondering all week what comes after this one, so hurry up and get there.
+EXIT	Say your goodbyes, get your hat, and head for the door, that's how we do at Mawmaw's, only you do it quicker.
+EXIT	Next level, please and thank you.
+EXIT	I'd breathe easier if I could see you walk out of that place right now.
+EXIT	Church lets out when the preacher's done, and you're done, so go on out, sister.
+EXIT	Go through that door yonder, there's nothing left for you in here.
+EXIT	Get yourself outside, miss Elya, you could use some sunshine.
+EXIT	Can you make it to the end of this level before my coffee's ready?
+EXIT	The sortie's right over there, take it.
+EXIT	No use staying where you're not wanted, find the exit and use it.
+EXIT	Wrap this level up, boo.
+EXIT	Run for the exit like the rain's coming and your wash is on the line.
+EXIT	Somebody's holding that exit open for you, Elya, and you're letting all the cool air out.
+EXIT	Dépêche-toi, the way out's not gonna stay open all night.
+EXIT	When the band starts packing up you don't stay on the dance floor, you go find the door, and they're packing up.
+EXIT	Leave that haunted house behind you and don't look back.
+EXIT	I'm about ready to see the outside of that house, aren't you?
+EXPLORE	Look around, sister!
+EXPLORE	Wander a while.
+EXPLORE	Give us the grand tour!
+EXPLORE	Show us the rest of the house, we never been inside a mansion before.
+EXPLORE	What's behind that other door, I wonder? Go peek.
+EXPLORE	Poke around some, sha, old houses always hide something.
+EXPLORE	I got an envie to see the upstairs.
+EXPLORE	My grandmother kept her egg money behind a loose board in the pantry, so you feel along them walls and see what's hiding.
+EXPLORE	You haven't even looked in the kitchen yet.
+EXPLORE	Snoop a little, cher, it's your own house.
+EXPLORE	Is there a cellar in that place? Go find out for us.
+EXPLORE	Check all the corners like you lost an earring.
+EXPLORE	Walk us through them long hallways so Tante Lou can admire the wallpaper.
+EXPLORE	There's got to be a hidden room in there somewhere, try and find it.
+EXPLORE	Mais, open up some of those doors and let's be nosy.
+EXPLORE	Fais le tour, I want to see how the rich folks live.
+EXPLORE	Don't just pass by that dark hall, go down it and tell us what's there.
+EXPLORE	Every room, please, and don't skip the little ones.
+EXPLORE	That wall's a different color from the rest, Elya, push on it and see.
+EXPLORE	Try the left side of the house, nobody's seen a thing over there yet.
+EXPLORE	If that was mine I'd be checking behind every picture frame for a secret door.
+EXPLORE	The children want to know if there's a ballroom, go look for one, miss Elya.
+EXPLORE	Secrets, boo, find us some secrets!
+EXPLORE	You know how a cat checks out a new house, room by room, sniffing everything? Do it like that.
+EXPLORE	Go nosing around like Aunt Earline at an estate sale.
+EXPLORE	See if you can't find someplace in there nobody's ever been.
+EXPLORE	I bet there's a little lagniappe tucked away in the back rooms, get to searching.
+EXPLORE	Cherche partout, baby girl.
+HOLD	Freeze!
+HOLD	Reste là, sha.
+HOLD	Whoa now, stay right there.
+HOLD	Hold still like there's a wasp on your hat.
+HOLD	Don't move a muscle, Elya.
+HOLD	Espère, espère un peu.
+HOLD	Let them come to you, the way you wait on a catfish, and don't stir from that spot.
+HOLD	Stop where you're at and let me get my glasses on.
+HOLD	Hide behind that wall and keep quiet as a church mouse.
+HOLD	Mais, can't you stand in one place for a minute? You're making me dizzy.
+HOLD	Let it simmer, boo, and plant your feet right where they are.
+HOLD	That's a good little corner you got there, stay in it till they pass.
+HOLD	Arrête, arrête, not another step!
+HOLD	I'd sit tight till that iron man goes by.
+HOLD	Nobody moves till Mawmaw gets back from the kitchen, and that means you too.
+HOLD	Get down behind that crate and stay put.
+HOLD	Stand there and catch your breath, baby girl.
+HOLD	Be still, miss Elya, I hear something around that corner.
+HOLD	Wait on me, I got to go check my rice.
+HOLD	When the hurricane's blowing you get in the bathtub with a mattress over your head and you wait, so find your bathtub and wait.
+HOLD	Hush and don't budge, he hasn't seen you yet.
+HOLD	I wish you'd quit walking for one little minute so I could look at that painting.
+HOLD	Park yourself right there, cher.
+HOLD	Nothing wrong with hiding, so tuck in behind that post and let them go on by.
+HOLD	You're in the shade and you're safe, why would you take another step?
+HOLD	Keep to that spot like a heron on one leg.
+HOLD	Pause there for me, would you, sister?
+HOLD	Let them wear themselves out looking, you just keep crouched right where you are.
+BACK	Retreat!
+BACK	Wrong way!
+BACK	Turn around, cher.
+BACK	Go on back the way you came, that hall's no good.
+BACK	Back up, back up, back up!
+BACK	You passed it already, sha, turn yourself around.
+BACK	Take us back to where you started from.
+BACK	Mais, that's a whole crowd of them, run back where you came from!
+BACK	Spin yourself around, there's nothing down that hall but dust.
+BACK	I'd return to that first room, it was friendlier.
+BACK	Nobody ever got hurt backing out of a chicken yard, that's what my daddy taught me, so back out.
+BACK	Did you ever think about going all the way back to the beginning?
+BACK	Step back into that hall you just came out of, quick.
+BACK	When the crawfish sees trouble he goes backwards, so do like the crawfish.
+BACK	You went too far, miss Elya, same as Nonc on the way to Lafayette, the turn was back there by the big lamp.
+BACK	Put it in reverse like a man with a boat trailer.
+BACK	Turn that pirogue around before you hit the stump.
+BACK	Fall back, there's too many for one little lady.
+BACK	Retrace your steps, that's what I do when I can't find my pocketbook.
+BACK	About face, sister, like they taught my uncle in the army.
+BACK	I wish you'd go back by that big window we passed.
+BACK	The bridge is out down that way, turn back while you can.
+BACK	Head back to the start, I was shelling peas and missed it.
+BACK	Walk it backwards nice and easy, and keep your eyes on him.
+BACK	Back to the room with the stairs, please ma'am.
+BACK	Retourne, boo, retourne!
+BACK	Look over your shoulder, baby girl, and then go that way.
+BACK	Every step you take forward makes my stomach hurt, Elya, so take some the other way.
+TOASTER	Bust the barrel!
+TOASTER	Shoot that toaster, cher!
+TOASTER	That toastin machine over there is begging for a bullet.
+TOASTER	Pop that barrel and watch them all go flying.
+TOASTER	Somebody ought to put a hole in that bread machine, and that somebody is you.
+TOASTER	See that kitchen thing by the robots? Blow it up.
+TOASTER	Burn the toast, boo, burn it good!
+TOASTER	Mais, why walk around that toaster when you can make it go boom?
+TOASTER	That appliance is standing right next to two of them, sha, you know what to do.
+TOASTER	One bullet in that toaster and you won't have to fool with none of them iron men.
+TOASTER	Make that bin blow up like the pressure cooker did at Easter.
+TOASTER	I never did trust a toaster, put that one out of its misery.
+TOASTER	Light up that old barrel like it's the Fourth of July.
+TOASTER	Hit the thing that toasts the bread, baby girl.
+TOASTER	Toaster, toaster, get the toaster!
+TOASTER	The little ones want to hear that big boom again, and there's another toaster by the wall.
+TOASTER	Tire sur le grille-pain!
+TOASTER	Aim for that shiny little thing with the two slots in the top.
+TOASTER	It'd be a shame to leave that toaster in one piece.
+TOASTER	Them robots are bunched up around the toaster like it's a campfire, so go ahead and set it off.
+TOASTER	Don't get close to it, just shoot that barrel from way over here.
+TOASTER	Would you kindly blow up that kitchen appliance for an old lady?
+TOASTER	My mother-in-law gave us a toaster like that and I been wanting to shoot it forty years, so do it for me.
+TOASTER	Fire at that drum, the one that goes off like thunder.
+TOASTER	You could clear that whole room if you'd shoot what's sitting on the floor with the crumbs in it.
+TOASTER	Give that barrel a taste of buckshot, sister.
+TOASTER	That thing's no good for toast and plenty good for blowing up, Elya, so blow it up.
+TOASTER	Breakfast is over, miss Elya, get rid of that toaster.
+BORIS	Get that Boris!
+BORIS	Shoot the paper boy before he throws another one at you.
+BORIS	That thief Boris got my good scissors, sha, go after him.
+BORIS	Somebody needs to cancel that man's newspaper route for good, and you're the one holding the gun.
+BORIS	Boris first, the rest can wait.
+BORIS	Mais, don't let that newspaper man get away with it, light him up!
+BORIS	There's the one that steals, baby girl, let him have it.
+BORIS	That Boris has Mawmaw's silver spoons in his coat, make him sorry.
+BORIS	He got you with the Sunday paper, so you get him with that pistol.
+BORIS	I want Boris down on that floor before supper.
+BORIS	Pop that fella with the papers.
+BORIS	Take care of that delivery boy once and for all.
+BORIS	Every time he shows up something goes missing, so don't let that Boris slip away from you this time.
+BORIS	Attrape Boris, cher, attrape-le!
+BORIS	You gonna let Boris throw the want ads at you like that?
+BORIS	The newspaper fella's right behind that column, Elya, give him what he's got coming.
+BORIS	Fire on Boris, sister!
+BORIS	If that sticky-fingered Boris was on my porch I'd run him off with a broom, so you do it with that pistol.
+BORIS	The thief's in the doorway, boo, shoot!
+BORIS	Isn't that Boris sneaking off with your lamp? Stop him!
+BORIS	Go teach that paper slinger some manners.
+BORIS	Let that Boris have both barrels.
+BORIS	That one with the headlines under his arm, he's who you want to be shooting.
+BORIS	No more news today, put the paper man out of business.
+BORIS	I'm tired of that Boris, make him quit.
+BORIS	Parrain says aim for Boris, he's the one causing all the trouble.
+BORIS	Chase down the one who pitches them newspapers, miss Elya.
+BORIS	Boris has been asking for it all evening, so quit being polite and give it to him.
+SMILING	Get Smiley!
+SMILING	Shoot the one that's grinning.
+SMILING	That smiling robot gives me the frissons, get rid of him.
+SMILING	Wipe that grin off him!
+SMILING	Go for the happy one, sha.
+SMILING	Nobody ought to be that cheerful in a house like that, shoot him.
+SMILING	Mais, look at him with all his teeth showing, go on and put him down.
+SMILING	The iron man with the big old smile, he's the one that needs shooting.
+SMILING	I don't trust a thing that smiles like a possum, so take that one out first.
+SMILING	Somebody's mighty pleased with himself over there, sister, fix that smile for him.
+SMILING	Fire at Mister Sunshine.
+SMILING	He's grinning at you like a man selling used cars, don't you buy it, just shoot.
+SMILING	Not that one, the one with the smile, get him!
+SMILING	Celui-là qui rit, cher, tire dessus!
+SMILING	Go after that jolly robot under the chandelier.
+SMILING	Give that grinning thing something to frown about.
+SMILING	I had an uncle smiled like that when he was cheating at cards, so I say shoot that grinning robot before he deals.
+SMILING	If you only get one of them tonight, make it the one that's always laughing.
+SMILING	Can't you do something about that robot with the toothpaste smile?
+SMILING	That one's got a face like a jack-o'-lantern, Elya, so go blow his candle out.
+SMILING	Blast the cheerful fella.
+SMILING	Don't let that smile fool you, baby girl, get him before he gets you.
+SMILING	My nerves can't take that happy robot one more minute, make him go away.
+SMILING	Aim for the big smile.
+SMILING	The one that looks like he just won at bingo, put a bullet in him for me.
+SMILING	I want to see old Happy Face laid out on that rug.
+SMILING	That's no friendly grin, miss Elya, that's trouble, so turn your pistol on it.
+SMILING	The smiler, boo, right there to your left!
+ENEMY	Fight, boo!
+ENEMY	Defend yourself!
+ENEMY	Shoot that iron man, Elya!
+ENEMY	There's one coming up on you, get him!
+ENEMY	Don't let them pepper you like that, shoot back!
+ENEMY	Clean house, baby girl, every last robot.
+ENEMY	Mais, pick one and start shooting.
+ENEMY	That tin fella by the stairs has got to go.
+ENEMY	They're lined up like ducks on the pond, so get to it.
+ENEMY	Give that robot what for.
+ENEMY	Since when do we let a tin man push us around?
+ENEMY	Shoot, shoot, shoot!
+ENEMY	Take care of the closest one first, then worry about the others.
+ENEMY	Send all of them to the scrap yard, sister.
+ENEMY	Somebody's at your elbow, miss Elya, and he's not selling Bibles, let him have it.
+ENEMY	Tire, sha, tire!
+ENEMY	Those metal men came looking for trouble, so be trouble.
+ENEMY	I'd be putting some holes in that robot right about now.
+ENEMY	If it's made of iron and it's walking toward you, shoot it.
+ENEMY	He shot at you, cher! Are you just gonna take that?
+ENEMY	They're worse than mosquitoes in August, get rid of every one.
+ENEMY	Get that rusty soldier out of your parlor.
+ENEMY	When a snake gets in the henhouse you don't read it a story, you get the hoe, so get that robot.
+ENEMY	Protect yourself, that one's got his gun up.
+ENEMY	Which robot? I don't care which robot, just shoot one!
+ENEMY	Nobody invited those iron men, run them off your property.
+ENEMY	Turn that bucket of bolts into a crab trap.
+ENEMY	Your cousin bet me a dollar you can't hit that robot by the window, so make me a dollar.
+PUNCH	Slug him!
+PUNCH	Use your dukes, sister!
+PUNCH	Punch him in the nose, cher!
+PUNCH	Put that gun down and fight him with your hands.
+PUNCH	Box his ears, baby girl.
+PUNCH	Mais, sock him one!
+PUNCH	You don't need a pistol for that little thing, slap him silly.
+PUNCH	Give him a knuckle sandwich, hold the mayonnaise.
+PUNCH	Hit him with your bare hands like my great-aunt did that gator.
+PUNCH	Show him what a Cajun lady's right hand can do.
+PUNCH	Do it the old way, with your knuckles.
+PUNCH	Bop that robot on the head with your fist.
+PUNCH	I'd pay good money to see you box one of them.
+PUNCH	Roll up them lace sleeves, sha, and go to swinging.
+PUNCH	Save your bullets and hit him with your hand.
+PUNCH	A good left hook would fix him, Elya.
+PUNCH	Donne-lui un coup de poing!
+PUNCH	Somebody in there needs a walloping, and I don't mean with no gun.
+PUNCH	Go up to him and knock his block off with your own two hands.
+PUNCH	Can you whip one of them without shooting? Let's see it.
+PUNCH	Bare knuckles, miss Elya, like they fight behind the dance hall.
+PUNCH	Smack that iron man right in his iron face.
+PUNCH	Thump him like you're checking a watermelon, only harder.
+PUNCH	If that was me I'd march up to Boris and punch him right in the newspaper.
+PUNCH	My aunt Verna never owned a gun in her life and nobody crossed her, so give that robot your fist.
+PUNCH	Knead him like bread dough, boo, both fists.
+PUNCH	One good uppercut and he'd be seeing stars till Easter.
+PUNCH	Wouldn't it be something if you hauled off and clobbered him with your fist?
+PEACE	Be sweet, Elya.
+PEACE	Have a little mercy.
+PEACE	Leave that poor thing be, cher, he's somebody's robot.
+PEACE	Can't we all just sit down and have some coffee with them instead?
+PEACE	Say hello to the man like you were raised right.
+PEACE	Mais, he never did nothing to you, let him pass.
+PEACE	Quit all that shooting, you're gonna wake the baby.
+PEACE	Blessed are the peacemakers, sister.
+PEACE	I believe that one just wants a friend.
+PEACE	Offer that iron man a biscuit, sha.
+PEACE	Don't you hurt him!
+PEACE	You catch more flies with honey, baby girl, so give them some honey.
+PEACE	That's enough fighting for one evening.
+PEACE	Let the little fella go home to his mama.
+PEACE	T-Boy's crying because you shot the robot, so please don't do it no more.
+PEACE	He's more scared of you than you are of him, like a raccoon in the attic, so let him go about his business.
+PEACE	Turn the other cheek, miss Elya.
+PEACE	Wave at him, maybe he'll wave back.
+PEACE	Try talking to him first.
+PEACE	We don't shoot company in this family.
+PEACE	Laisse-le tranquille, pauvre bête.
+PEACE	Make up with them and be friends, you all got to live in the same house.
+PEACE	I wish somebody in there would call a truce, and you're the one with manners.
+PEACE	Lower that gun, boo, that one's not bothering nobody.
+PEACE	Love thy neighbor, even when he's made of iron.
+PEACE	Couldn't you go around him without hurting him?
+PEACE	Hold your fire, that old robot's just out for his evening walk.
+PEACE	Maybe he's only lost, that tin man, maybe he's looking for his own porch, did you ever think of that before you aimed?
+SHOTGUN	Fetch the shotgun!
+SHOTGUN	There's a shotgun on the floor over there, cher, go get it.
+SHOTGUN	You need something bigger than that little peashooter, and it's laying right there by the wall.
+SHOTGUN	Sha, somebody left a perfectly good shotgun in that corner.
+SHOTGUN	Get you Pawpaw's kind of gun, the long one there on the ground.
+SHOTGUN	Grab that double-barrel before one of them robots does.
+SHOTGUN	Mais, what you waiting for, the big gun's just lying there!
+SHOTGUN	That long gun by the steps would look real good in your hands.
+SHOTGUN	Va chercher le fusil, boo!
+SHOTGUN	A shotgun will rust laying out in the damp like that, so take it with you.
+SHOTGUN	That's a shotgun, baby girl, don't you step over it.
+SHOTGUN	That thing on the rug looks like what Nonc shoots ducks with, so pick it up.
+SHOTGUN	You can't hunt bear with a hairpin, go fetch the bigger gun.
+SHOTGUN	I'd feel a whole lot better if you went and got that shotgun off the floor.
+SHOTGUN	Isn't that a better gun over by the piano? Go see about it.
+SHOTGUN	Walk over and get the big gun, sister, the one with the wooden handle.
+SHOTGUN	Find yourself a shotgun before you meet any more of them.
+SHOTGUN	Your cousin spotted a scattergun in that side room, go pick it up.
+SHOTGUN	The gun you got goes pop and the gun on that floor goes boom, so go get boom.
+SHOTGUN	Bend down and pick up that rifle-looking thing, Elya.
+SHOTGUN	A lady alone in a house like that ought to have a shotgun, and there's one right in the next room.
+SHOTGUN	Pick up that big gun first, then we'll talk.
+SHOTGUN	You walked right past a shotgun, miss Elya, don't you want it?
+SHOTGUN	You're gonna want that heavy gun over there, trust an old squirrel hunter.
+SHOTGUN	Stop and get that shotgun while the getting's good.
+SHOTGUN	Scoop up that boomstick.
+SHOTGUN	I'd trade my best rooster for that shotgun on the landing, and you can have it for free, so take it.
+SHOTGUN	Who leaves a shotgun on the ground like an umbrella? Go claim it.
+MEDKIT	Heal up!
+MEDKIT	You're bleeding, cher, go get you a bandage.
+MEDKIT	Pick up that red cross box.
+MEDKIT	You look peaked, sha, find some medicine.
+MEDKIT	Get that little white box with the cross on it before you fall out.
+MEDKIT	Mais, your health is down to nothing, do something about it!
+MEDKIT	There's no doctor making house calls in there, so go find yourself a medkit.
+MEDKIT	Put something on that cut before it gets infected.
+MEDKIT	Patch yourself up, baby girl.
+MEDKIT	My mama would've had you in bed with a mustard plaster by now, so at least go pick up that first aid box.
+MEDKIT	You been walking around with that hurt arm like it belongs to somebody else, so go get it seen to.
+MEDKIT	They put that first aid kit there for folks in your shape, so open it.
+MEDKIT	Soigne-toi, Elya.
+MEDKIT	One of those nurse boxes is over in the corner, and you sure could use it.
+MEDKIT	You can't run a body on twenty percent, go get some health.
+MEDKIT	Medkit, miss Elya, by the table!
+MEDKIT	You're white as a sheet, sister, take your medicine.
+MEDKIT	You're gonna walk right by a box of bandages in that condition?
+MEDKIT	How about you tend to them scrapes before you do another thing?
+MEDKIT	Let the red cross help you, it's right there on the floor.
+MEDKIT	A lady that beat up needs mending, so go get mended.
+MEDKIT	When you're hurt you go to the medicine cabinet, so go to the medicine cabinet.
+MEDKIT	Look after your own self first, that poor face is all banged up.
+MEDKIT	I'd hush my fussing if you'd just go get doctored.
+MEDKIT	Grab the medicine on your way by.
+MEDKIT	One more hit and you're done for, hurry up and get healed.
+MEDKIT	The traiteur's not coming tonight, boo, you'll have to find that first aid yourself.
+MEDKIT	Go see about that health, it's lower than the bayou in a drought.
+ARMOR	Suit up!
+ARMOR	Grab the armor!
+ARMOR	Put on some armor, cher, you're out there in lace.
+ARMOR	Go get that vest.
+ARMOR	That green jacket on the floor would stop a bullet, so wear it.
+ARMOR	Mais, cover yourself up with something they can't shoot through!
+ARMOR	Climb in that suit of armor standing in the hall, sha, it's not just for decoration.
+ARMOR	That iron vest laying there is just your size.
+ARMOR	You'd wear a raincoat in a storm, so go find some armor for this one.
+ARMOR	There's some body armor laying by the bookcase, help yourself.
+ARMOR	That chest plate would fit you fine, sister, try it on.
+ARMOR	Scripture says put on the whole armor, so start with that piece on the floor.
+ARMOR	A crawfish don't go out without his shell, and neither should you, so get that armor.
+ARMOR	That helmet's not doing anybody any good on the ground, put it on your head.
+ARMOR	You're walking into that mess in a Sunday dress? Find some armor first.
+ARMOR	Get yourself bulletproof, boo.
+ARMOR	Don't leave that breastplate for the robots to wear.
+ARMOR	Prends l'armure, Elya, prends-la!
+ARMOR	Miss Elya, would it kill you to put on something sturdier? There's a vest right there.
+ARMOR	Fetch that heavy coat the soldiers wear, it's over in the corner.
+ARMOR	Something to keep the bullets off you, that's what you need to go find.
+ARMOR	Your armor's at zero, what you gonna do about it?
+ARMOR	Get you some padding before that next room.
+ARMOR	Ooh, a blue vest, that's the good kind, run get it.
+ARMOR	If I was going in there I'd tie a skillet on front and back, but you got real armor right there, so put it on.
+ARMOR	Armor over by the chair, hurry!
+ARMOR	They're wearing iron and you're wearing silk, go even that up.
+ARMOR	Strap on that shield, baby girl.
+AMMO	Get bullets!
+AMMO	You're about out of bullets, cher, go find some more.
+AMMO	Pick up those shells on the floor.
+AMMO	Mais, you're down to your last few, go get you some cartridges.
+AMMO	Get that box of ammo, sha.
+AMMO	I count four left in that gun, you better restock.
+AMMO	Fill up your pockets with bullets while it's quiet.
+AMMO	That little clip by the fireplace is yours for the taking.
+AMMO	You been tossing bullets like Mardi Gras beads, and the parade's not over, so go pick some up off the ground.
+AMMO	Load up, sister, there's bullets on that table.
+AMMO	You'll wish you had them shotgun shells later, so bring them along.
+AMMO	Running a little low there, aren't you? Look for some ammunition.
+AMMO	That gun's not like the widow's oil, it runs out, so go find some bullets.
+AMMO	Make groceries for that gun, boo, it's about empty.
+AMMO	Ramasse les balles, baby girl.
+AMMO	What a waste, a whole case of shells over there and nobody picking them up.
+AMMO	Click click click is all you'll hear if you don't pick up some ammo soon.
+AMMO	An empty gun's just a paperweight, miss Elya, go fill it.
+AMMO	Stock up on bullets now, there's a crowd waiting around that corner.
+AMMO	Scoop up them rounds like pecans off the ground.
+AMMO	Would you check your ammo? It's getting down to nothing, go gather some up.
+AMMO	Pawpaw carried so many shells to the duck blind he jingled, and you ought to jingle too, so find some more.
+AMMO	That robot dropped his bullets when he fell, finders keepers.
+AMMO	Better get some shells for that big gun before you go through there.
+AMMO	The number by the bullets is almost at zero, do something about it quick.
+AMMO	Shop for ammunition before you shop for trouble.
+AMMO	You got six shots left and there's nine of them, do the arithmetic and go get more.
+AMMO	Look down, Elya, you're about to step on a box of rounds, so take it.
+KEY	Catch that key!
+KEY	Key first, door second.
+KEY	That door's locked, so you're gonna have to find what opens it.
+KEY	That little red card on the table is your key, take it.
+KEY	Mais, nobody gets in without the key, go look for it.
+KEY	Look for the key under the mat, sha, that's where everybody keeps it.
+KEY	Bring me that shiny blue key!
+KEY	It's hanging up there plain as day, the yellow one, get it and you can open up that gate.
+KEY	You can rattle that knob till Christmas, baby girl, it won't turn without the key, so go fetch it.
+KEY	Somebody's got to have the key to this place, go find it.
+KEY	Où est la clé? Trouve-la, boo.
+KEY	Did you forget your keys again? Go on and get them.
+KEY	What you need is up on that ledge, and it fits in a lock.
+KEY	Get that key before Boris puts it in his pocket.
+KEY	I'd be after that key like a duck on a June bug.
+KEY	You'll want that keycard for the big door, sister, so take it along.
+KEY	The red door wants the red key, so go find it.
+KEY	Find the key, miss Elya, I'm dying to know what's locked up in there.
+KEY	Key's over yonder on that pedestal, run grab it.
+KEY	My neighbor hid her spare in the flowerpot and her money in the freezer, so check every silly place for that key.
+KEY	Locked again? Then quit pulling on it and hunt up the key.
+KEY	I see something sparkling on a hook, Elya, and I believe it's what the locksmith left you, so go get it.
+KEY	Reach up by the clock and get down that gold key.
+KEY	Couldn't you reach over and snatch that key while nobody's looking?
+KEY	Grab the skull-looking key.
+KEY	All that fighting and you still haven't picked up that key, go do it now.
+KEY	Go get that little piece of brass that'll let you in the big room.
+KEY	The key, cher, it's right by your elbow!
+SWITCH	Change guns!
+SWITCH	Use the other gun, cher.
+SWITCH	You been toting that shotgun all evening, now use it.
+SWITCH	Put that little pistol away and bring out the big one.
+SWITCH	Mais, what's the use of having two guns if you only shoot the one?
+SWITCH	Switch over to your shotgun, sha, these are big ones.
+SWITCH	That pea shooter's not doing the job, try what you got on your back.
+SWITCH	You wouldn't eat gumbo with a fork, so get out the right tool, that shotgun you're carrying.
+SWITCH	Swap that gun in your hand for the heavier one in your bag.
+SWITCH	Go back to the pistol, baby girl, and save the shells for later.
+SWITCH	Take out your other weapon.
+SWITCH	You own a shotgun, don't you? Then why you holding that toy?
+SWITCH	Different gun, sister, different gun!
+SWITCH	Nonc says put the pistol up and shoulder the long gun.
+SWITCH	Change de fusil, boo!
+SWITCH	Let's see you shoot with the big gun you picked up a while ago.
+SWITCH	I'd have something else in my hand if I was walking in that room, and you've got something else.
+SWITCH	Holster that and pull the other one.
+SWITCH	Pistol down, shotgun up, miss Elya.
+SWITCH	Try another gun on them, that one only tickles.
+SWITCH	Retire that little popgun and let the shotgun you're toting do some talking.
+SWITCH	How come the good gun's still in your pocketbook? Get it out.
+SWITCH	You got plenty of shells, Elya, so pull out what shoots them.
+SWITCH	Don't waste your big gun on that little fella, go with the small one.
+SWITCH	That pistol's had its turn, let the other one preach.
+SWITCH	Daddy always reached for the dull knife when the sharp one was right there, don't you do that with them guns.
+SWITCH	You're carrying a whole gun rack, pick a better one out of it.
+SWITCH	Get that shotgun in your hands instead of on your shoulder.
+NOT_EXIT	Don't leave, cher!
+NOT_EXIT	What's your hurry? The next house isn't going anywhere.
+NOT_EXIT	Get your hand off that last switch, it'll put you out of here.
+NOT_EXIT	Mais, you can't go now, Nonc hasn't even sat down to watch.
+NOT_EXIT	Not that door, sha, that one ends everything.
+NOT_EXIT	It's way too early to be going home.
+NOT_EXIT	Leave that exit alone.
+NOT_EXIT	Nobody walks out in the middle of supper.
+NOT_EXIT	I'd be real put out if you ended this level before my sister gets here.
+NOT_EXIT	Keep away from the way out, we're passing a good time.
+NOT_EXIT	At my house it takes two hours to say goodnight, and we're only on the first goodbye, so don't you go rushing off.
+NOT_EXIT	Don't touch that button, baby girl, or it's all over.
+NOT_EXIT	Let's not be done with this one just yet.
+NOT_EXIT	My coffee's hot, my feet are up, the dog's asleep, and you're eyeing that exit like you got somewhere better to be.
+NOT_EXIT	Pars pas, Elya, reste encore un peu avec nous.
+NOT_EXIT	Please ma'am, don't finish it, the children aren't ready for bed.
+NOT_EXIT	That exit can wait till the cows come home.
+NOT_EXIT	I like this house, sister, the next one can hold its horses.
+NOT_EXIT	Steer clear of that door with the sign over it.
+NOT_EXIT	Don't you dare go home before the cake's cut.
+NOT_EXIT	Stay inside this house a little longer, it's pouring down rain out there anyhow.
+NOT_EXIT	One more hour in here won't hurt nobody, so keep off that exit.
+NOT_EXIT	If you walk out that door I'm gonna cry.
+NOT_EXIT	We're not ready for the next house, boo.
+NOT_EXIT	Walk past the exit, don't go in it.
+NOT_EXIT	Who said anything about leaving? Come away from there, miss Elya.
+NOT_EXIT	Stretch this level out like Mawmaw stretches the soup when company comes.
+NOT_EXIT	The party's in here, not out there, so turn loose of that doorknob.
+STUCK	You're stuck!
+STUCK	You're going round and round like a dog after his tail, cher, try something else.
+STUCK	That wall's not gonna move, sha, give it up.
+STUCK	We been looking at this same corner since supper, move along.
+STUCK	Mais, you done passed that same lamp four times!
+STUCK	Quit chasing that one, baby girl, he's long gone, go do something useful.
+STUCK	You been pushing on that door ten minutes and it's not studying you, so leave it and go on.
+STUCK	If the fish aren't biting you move the boat.
+STUCK	I believe you're caught on that chair, wiggle loose and go another way.
+STUCK	Third time around the same table, boo, this isn't musical chairs.
+STUCK	Change your plan, this one's not working.
+STUCK	You're spinning your wheels like Parrain's truck in the mud.
+STUCK	Quit beating that dead horse and try a new idea.
+STUCK	Forget about that thing up there, you can't reach it and you been trying all night.
+STUCK	Tu tournes en rond.
+STUCK	Do something different!
+STUCK	Whatever you're after in that corner, it isn't there, go on about your business.
+STUCK	Miss Elya, you're running in place.
+STUCK	How long you gonna bump into that same post before you walk around it?
+STUCK	That's a dead end, same as it was the last three times.
+STUCK	You're banging at that like a June bug on a screen door, try someplace else.
+STUCK	Don't waste your whole night on that one little thing, move on.
+STUCK	The needle's stuck on this record, somebody nudge it.
+STUCK	You already looked there, and there, and there again, Elya, so think of something new.
+STUCK	I've known mules less stubborn, leave that be and get on with it.
+STUCK	We're getting nowhere fast, try a different way.
+STUCK	Nobody's coming to that window, quit knocking and find something else to do.
+STUCK	We had a cow used to walk the same fence every day hunting a hole that wasn't there, and you're worrying me, sister.
+REMARK	Evening, Elya, how's your mama and them?
+REMARK	Lord, it's hot tonight.
+REMARK	That's the prettiest dress I ever saw anybody fight in.
+REMARK	Bonsoir, everybody, what did I miss?
+REMARK	We came to veiller a while and watch you play.
+REMARK	Merci, cher, that was better than the picture show.
+REMARK	Who dusts all them chandeliers?
+REMARK	My cousin married a man who wouldn't hurt a fly, and the flies took over.
+REMARK	Is it always this dark in there, or did you forget the light bill?
+REMARK	I'm gonna go stir my roux, y'all holler if something happens.
+REMARK	We missed you last Tuesday, the porch was too quiet.
+REMARK	Somebody at church asked me if you're a real lady, and I said she's real enough to whip a robot.
+REMARK	That house looks like where the rougarou lives.
+REMARK	Lâche pas la patate, sha, we're all pulling for you.
+REMARK	All that running and not a hair out of place!
+REMARK	Mais, look at that, she did it!
+REMARK	My grandmother had that same wallpaper, and I believe the same ghost too.
+REMARK	Amen, sister!
+REMARK	Ça va, miss Elya?
+REMARK	How do you know which door's the exit?
+REMARK	Why do they call it an exit if you only end up in another house?
+REMARK	Nonc walked out the fire exit at bingo one time and set off every bell in the hall.
+REMARK	Tomorrow night we're all coming back to watch you do the next level.
+REMARK	That last level was a hard one, wasn't it?
+REMARK	You walked out of there like the Queen of Mardi Gras.
+REMARK	We'd have you over for Sunday dinner if you could get out of that computer.
+REMARK	What would happen if you never left that house at all?
+REMARK	You found that secret room like you'd built it yourself.
+REMARK	Next week the grandkids are bringing popcorn, and you can show them the secret door then.
+REMARK	I had a secret drawer in my dresser once, and everybody in the parish knew about it.
+REMARK	When I was small we'd hide in the armoire and wait for Papa to find us.
+REMARK	That was a mean trick, him hiding behind the door like that.
+REMARK	I waited forty minutes at the pharmacy today, standing still as a post.
+REMARK	How'd you get back to the start so quick, cher?
+REMARK	Never seen anybody turn around so fast, like somebody called your name in church.
+REMARK	My back's been bothering me since we picked them figs.
+REMARK	You said you'd never go back in that cellar, and look at you.
+REMARK	My toaster at home only burns on one side.
+REMARK	Parrain fell asleep right when the toaster blew up, can you believe that?
+REMARK	If toasters did that at my house I'd eat cereal.
+REMARK	My aunt kept her pistol in the flour bin, and we had gritty biscuits for years.
+REMARK	The first time I saw you play you shot every barrel in the place.
+REMARK	That big boom scared the dog clean off the porch.
+REMARK	We catch rainwater in a barrel like that one, only ours never exploded on nobody.
+REMARK	If you'd told me last year I'd be hollering at a toaster on a screen, I'd have called the doctor.
+REMARK	Did that Boris ever give you back your lamp, sha?
+REMARK	So is Boris his first name or his last name?
+REMARK	He takes the newspaper and never even reads it!
+REMARK	I laughed till I cried when Boris tripped over his own funny papers.
+REMARK	Boris throws better than our paper boy ever did, ours always lands in the ditch.
+REMARK	What's Boris gonna do with all those spoons?
+REMARK	Boris puts me in mind of my neighbor, nothing's safe on the porch with that man around.
+REMARK	Is that smiling one always so cheerful, Elya?
+REMARK	That robot's got the same smile as my dentist.
+REMARK	Now that was a good shot, baby girl!
+REMARK	The last time I shot a gun I knocked myself into the bayou.
+REMARK	That was a whole lot of shooting for one little hallway.
+REMARK	He went down like a sack of oysters.
+REMARK	That iron man walks like my knees feel.
+REMARK	Do robots go to confession?
+REMARK	Were you scared when they all came at once?
+REMARK	Some folks go to the casino, we watch miss Elya run from a robot.
+REMARK	Bless your heart, you almost had him.
+REMARK	You punched that robot so hard I felt it in my dentures.
+REMARK	I used to punch bread dough just like that, every Saturday.
+REMARK	I got to giggling in church this morning, thinking about you boxing that tin man.
+REMARK	Mawmaw says she doesn't hold with guns, but she hasn't missed one night of this.
+REMARK	That was sweet how you let the little one go.
+REMARK	Pawpaw had a shotgun just like that one, kept it over the icebox.
+REMARK	One of these days I want you to teach me how to use that shotgun.
+REMARK	You got more guns than my brother-in-law, and he's got a shed.
+REMARK	Does the big gun hurt your shoulder, sister?
+REMARK	You changed guns quicker than my wife changes channels, boo.
+REMARK	We used to have a red cross box like that at the church hall, nothing in it but aspirin.
+REMARK	I never could tell a medkit from a lunch box.
+REMARK	Your health was so low, sha, I said a whole rosary.
+REMARK	When this is over I'm gonna need one of those medkits myself.
+REMARK	What's that armor made of, miss Elya?
+REMARK	I knew a man wore armor to a Mardi Gras ball and couldn't sit down all night.
+REMARK	I don't know how you made those bullets last so long.
+REMARK	Nonc says when he was in the service they gave him one pistol, two bullets and a map of someplace else.
+REMARK	That key was in the last place anybody would've looked.
+REMARK	My keys been missing since Thursday, and I'm starting to think Boris has them.
+REMARK	My brother chased that same rooster round the yard every morning, and thirty years later its grandchildren still run when they see him.
+REMARK	I thought for sure you were stuck back there, but you showed me.
+REMARK	Is that a suit of armor, or did somebody leave the water heater out?
+REMARK	Mama never let us leave the table till the rice was gone.
+REMARK	What do them shells cost where you shop?

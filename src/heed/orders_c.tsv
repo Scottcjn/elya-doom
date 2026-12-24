@@ -1,0 +1,592 @@
+EXIT	Might I trouble you to make for the way out, Miss Elya?
+EXIT	Next level, please.
+EXIT	That door at the end of the hall leads outside; kindly go through it.
+EXIT	We have seen quite enough of this house, and our carriage is waiting at the gate.
+EXIT	Onward to the next chapter, for this one has been read from cover to cover.
+EXIT	It would please the whole panel to see this level completed before the news at six.
+EXIT	The exit sign is glowing on your left; would you be so good as to follow it?
+EXIT	Class is dismissed, and you may now leave the building in an orderly fashion.
+EXIT	Finish the level.
+EXIT	Navigate to the exit coordinates and conclude this map.
+EXIT	Shall we bid this gloomy mansion farewell and step out into the fresh air?
+EXIT	I should dearly love to know what level two looks like, and only you can take us there.
+EXIT	Go on through that doorway, please, there is no need to knock.
+EXIT	With the consent of my fellow hosts, I move that we adjourn this stage and proceed to the following one.
+EXIT	Time to leave, my dear.
+EXIT	Kindly press the exit switch at the end of that corridor.
+EXIT	Depart!
+EXIT	The shortest route out of this building is two lefts and a right; please take it.
+EXIT	If you were to slip out by the front door at this point, nobody on this call would object.
+EXIT	Pray, show us out of this dreadful house before the clock strikes again.
+EXIT	As your timekeeper, I recommend heading for the finish line without any further detours.
+EXIT	Let's go, Elya, a change of scenery would do everyone good.
+EXIT	Miss Elya, I have a train to catch at half past, and I would so like to see you walk out of that house before I must hang up.
+EXIT	Out we go!
+EXIT	Everything on this floor has been done, dusted and alphabetised, which leaves only the way out.
+EXIT	Could you see yourself out, little Elya, and take the audience along with you?
+EXIT	Our programme has two more levels to cover tonight, hence my plea that you wrap this one up.
+EXIT	Would you take the lift down to the next level?
+EXPLORE	Would you give us the grand tour of the house?
+EXPLORE	I have a hunch that one of these walls is hollow; do go and test my theory.
+EXPLORE	Please have a look around.
+EXPLORE	Survey the uncharted sectors of the map and report what you find.
+EXPLORE	Your conservatory has been sadly neglected this evening; might we pay it a visit?
+EXPLORE	In my library the best things are always behind the last shelf, which is why you should poke about in the corners.
+EXPLORE	Curiosity earns a gold star, Elya; show us the rooms you have not opened yet.
+EXPLORE	Wander a bit, my dear.
+EXPLORE	I wonder what lies at the top of those stairs; would you take us up to see?
+EXPLORE	Your map coverage stands at forty percent, a figure I would like you to raise.
+EXPLORE	Explore!
+EXPLORE	We would all be delighted to see the rest of your home.
+EXPLORE	Try pressing against that odd-looking panel, since it may well conceal a hidden chamber.
+EXPLORE	A house this old must have a secret passage, and I should be thrilled if you found it.
+EXPLORE	Let your gaze travel slowly over the whole room, please; our architect wishes to admire the ceiling.
+EXPLORE	You have walked past that side corridor twice, and the suspense about where it goes is unbearable.
+EXPLORE	Show us something we have not seen yet.
+EXPLORE	Perform a systematic sweep of every chamber on this storey.
+EXPLORE	May we peek into the cellar?
+EXPLORE	Pretend you are a cat in a new house, Miss Elya, and inspect everything.
+EXPLORE	Somewhere in here is a hidden alcove with your name on it, so have a good rummage.
+EXPLORE	Hunt for secrets, please.
+EXPLORE	I propose a leisurely stroll through the remaining rooms before we discuss anything else.
+EXPLORE	How about a look behind those curtains?
+EXPLORE	The guidebook mentions a portrait gallery on this floor; could you locate it for our listeners?
+EXPLORE	Leave no stone unturned, as my headmistress used to say.
+EXPLORE	Our viewers have written in from eleven countries to ask what is behind the double doors in the west wing, and I promised them you would go and look.
+EXPLORE	What a pity it would be to own so many rooms and show your guests only three.
+HOLD	One moment, please; remain exactly where you are.
+HOLD	Kindly stand still while I adjust my spectacles.
+HOLD	Halt!
+HOLD	Would you mind waiting there until our third host has reconnected?
+HOLD	Suspend all movement until further notice.
+HOLD	That alcove makes a splendid hiding place; do tuck yourself in and stay there.
+HOLD	Hold your position, please.
+HOLD	Patience, Miss Elya, not another step just yet.
+HOLD	Might I prevail upon you to pause there for a minute?
+HOLD	Freeze.
+HOLD	Set your velocity to zero and keep it there.
+HOLD	It would be wise to stay behind that pillar, well out of sight, until they have lost interest.
+HOLD	All this running is making me a little seasick; could you stop walking for a while?
+HOLD	Please don't move a muscle until I have finished my question.
+HOLD	Stay put, my dear.
+HOLD	Let us linger on this very spot, for the view is quite lovely.
+HOLD	What do we do before we cross a road, Elya? We stop, and we wait.
+HOLD	Rest here a while.
+HOLD	Do absolutely nothing for ten seconds, if you can bear it.
+HOLD	Hush now, keep to the shadows over there and let them walk past you.
+HOLD	The stream is lagging behind you, and I would ask you to keep still until it catches up.
+HOLD	I wish you would simply stand there quietly for a bit.
+HOLD	As a courtesy to our sketch artist, would you hold that pose?
+HOLD	Wait for us, Elya!
+HOLD	Don't budge from that corner before the coast is clear.
+HOLD	If it is not too much to ask, I should be grateful if you remained precisely on that square of carpet until my colleague returns with the tea.
+HOLD	Take a breather right there in the doorway.
+HOLD	Not yet, little Elya, wait for my signal.
+BACK	Do turn around, please.
+BACK	Kindly retrace your steps to the entrance hall.
+BACK	Retreat!
+BACK	I fear you have gone too far; head back the way you came.
+BACK	Execute a 180-degree turn.
+BACK	Would you return to where the level began, for the benefit of those who joined us late?
+BACK	A tactical withdrawal seems prudent at this point.
+BACK	Back up a few paces, my dear.
+BACK	Let's revisit the very first room, as I believe I left my gloves there.
+BACK	Reverse course, please.
+BACK	That was the wrong turning, Elya, and the right one is behind you.
+BACK	Fall back to a safer distance, if you would.
+BACK	When I lose the thread of a novel, I return to page one, and I advise you to do likewise with this level.
+BACK	The hallway you just left was far safer, and I would feel better if you were in it again.
+BACK	Withdraw, madam, withdraw!
+BACK	Could you walk backwards out of that room, slowly and with dignity?
+BACK	Return to your point of origin.
+BACK	There is no shame in running away from this lot, little Elya.
+BACK	You left your composure two rooms ago; let us go back for it.
+BACK	About face!
+BACK	Would you mind going back to the room with the piano? I was not done admiring it.
+BACK	Put some distance between yourself and that crowd, preferably a great deal of it.
+BACK	Undo your last thirty steps, to put it in engineering terms.
+BACK	Come away from there, it is much too dangerous!
+BACK	Homeward, Miss Elya, to the spot where this whole adventure started.
+BACK	What you want is directly behind you; all it takes is a pirouette.
+BACK	Discretion is the better part of valour, which is my polite way of telling you to run.
+BACK	The three of us have conferred, and we are unanimous that the corridor you left half a minute ago was the correct one, so please turn back.
+TOASTER	Would you kindly shoot that toaster?
+TOASTER	Breakfast is over, Miss Elya; please detonate the toaster.
+TOASTER	The appliance beside those two robots is explosive, and a single bullet in it would be most efficient.
+TOASTER	Blow up the barrel, please.
+TOASTER	That toaster is staring at you rather insolently, and I would not stand for it.
+TOASTER	Put one round into the bin by the wall.
+TOASTER	Toaster at two o'clock, fire when ready.
+TOASTER	Might one suggest making toast of the toaster?
+TOASTER	I have always wanted to see a kitchen appliance explode, and there is one right in front of you.
+TOASTER	Target the volatile container on your left rather than the creature next to it.
+TOASTER	Pop the toaster, Elya!
+TOASTER	Do give that barrel a bullet, my dear.
+TOASTER	One shot at the barrel would clear the entire room, if you would do us the honour.
+TOASTER	Kindly demonstrate to the class what happens when a bullet meets a toaster.
+TOASTER	Ignite the breakfast machine, please, from a sensible distance.
+TOASTER	That toaster has browned its last slice; end its career.
+TOASTER	Shoot the bin, not the robot.
+TOASTER	Rupture the pressurised drum near the doorway with your pistol.
+TOASTER	If I were you, I would save ammunition and let the exploding toaster do the work.
+TOASTER	Nothing would please me more than a loud bang from that toaster.
+TOASTER	Our sponsor sells ovens and would be overjoyed if you sent the competition's toaster up in smoke.
+TOASTER	I would never presume to tell a hostess how to run her kitchen, but that toaster is armed, the robots are close to it, and you have a gun.
+TOASTER	Toaster, please!
+TOASTER	That infernal bread machine must be dispatched at once.
+TOASTER	Aim for the explosive barrel and pull the trigger.
+TOASTER	I count one intact toaster in this hall, which is one too many.
+TOASTER	Don't waste your bullets on the crowd when a perfectly good barrel stands in their midst.
+TOASTER	Could the small appliance in the corner be persuaded to go off?
+BORIS	Kindly deal with Boris.
+BORIS	That scoundrel Boris has taken my umbrella; do shoot him.
+BORIS	The gentleman with the newspapers has earned a stern reply from your pistol.
+BORIS	Open fire on Boris, please.
+BORIS	Would you put a stop to that newspaper-throwing nuisance?
+BORIS	Boris is directly ahead, range eight metres, and still entirely unpunished.
+BORIS	Somebody ought to teach Boris that other people's belongings are not his, and you are the one holding the gun.
+BORIS	Engage the target designated Boris.
+BORIS	Get Boris!
+BORIS	A headline has just hit me squarely in the face, and I expect you to avenge me on the man who threw it.
+BORIS	Miss Elya, pray give Boris what he deserves.
+BORIS	He borrowed eleven library books and returned none of them; show Boris no mercy.
+BORIS	Take down the thief before he makes off with the silverware.
+BORIS	The newspaper man has forgotten his manners entirely, so let him have it.
+BORIS	Boris first, the others afterwards.
+BORIS	Cancel my subscription, Elya, by cancelling the fellow who delivers it.
+BORIS	Could you see to it that Boris never pilfers anything again?
+BORIS	Do go after that wretched Boris.
+BORIS	The man hurling the morning edition at you must be stopped, my dear.
+BORIS	Concentrate your fire on Boris and disregard the robots.
+BORIS	Would somebody rid us of that light-fingered Boris? I am looking at you, little Elya.
+BORIS	I would sleep so much better if Boris were defeated tonight.
+BORIS	After he helped himself to my hat, my notes and, I suspect, my microphone, I can no longer remain neutral: please shoot Boris.
+BORIS	Should you meet a fellow carrying everyone's spoons, shoot him without hesitation.
+BORIS	Retaliate against Boris immediately; his last newspaper cost you ten points of health.
+BORIS	Let Boris have both barrels.
+BORIS	Is it not high time that Boris got a taste of his own medicine?
+BORIS	The villain of this play is hiding behind the evening paper; please remove him from the stage.
+SMILING	Please shoot the smiling robot.
+SMILING	The one with the grin, Elya, that one!
+SMILING	That cheerful machine is far too pleased with itself; do wipe the smile off its face.
+SMILING	Target the unit whose mouth display is curved upwards.
+SMILING	Would you be so kind as to attack the happy one?
+SMILING	No robot should smile like that in a haunted house, and yours is the only gun in the room.
+SMILING	Engage the beaming one, please, and ignore its colleagues.
+SMILING	Grinning robot, straight ahead, take it out.
+SMILING	I find that robot's smile deeply unsettling and would appreciate its prompt removal.
+SMILING	Fire on the jolly fellow with all the teeth.
+SMILING	Might you attend to that smirking contraption first?
+SMILING	The merry one must go, my dear.
+SMILING	Don't be fooled by its friendly grin; shoot.
+SMILING	Laughing at a lady is unforgivable, so get that giggling robot.
+SMILING	Shoot Mister Cheerful, please.
+SMILING	As a portrait painter I adore a smile, but I beg you to extinguish the one on that robot.
+SMILING	Smiley is winking at you from the balcony, and I trust your pistol will reply.
+SMILING	Leave the gloomy ones for later and go for the cheerful one.
+SMILING	Let the grinning automaton have it, Miss Elya!
+SMILING	The smile is clearly a manufacturing fault; kindly take that robot out of service.
+SMILING	Could you turn that robot's smile upside down with a well-placed shot?
+SMILING	Eliminate the grinner.
+SMILING	I would begin with the delighted-looking machine, were I holding your gun.
+SMILING	A robot over there is smiling like a cat that got the cream; blast it.
+SMILING	Please disable the robot that looks as though it has won the lottery.
+SMILING	Such white teeth on a machine are an affront, and a bullet would be excellent dentistry.
+SMILING	Pray wait no longer, little Elya; the smug, smiling tin man is practically asking for it.
+SMILING	There are five machines in this corridor, four of them look suitably miserable, and I should like you to begin with the fifth, which is grinning from ear to ear.
+ENEMY	Please engage the closest hostile unit.
+ENEMY	Defend yourself, Miss Elya!
+ENEMY	A robot is approaching from the left; kindly shoot it.
+ENEMY	Clear the room of robots, if you would.
+ENEMY	You are under fire, and I strongly suggest that you return it.
+ENEMY	Do fight back, my dear.
+ENEMY	Fire!
+ENEMY	Those machines were not on the guest list; show them the business end of your pistol.
+ENEMY	Any robot will do; simply pick one and shoot.
+ENEMY	Neutralise all active threats in this sector.
+ENEMY	Would you mind terribly dispatching that mechanical fellow before he reaches you?
+ENEMY	Let them have it!
+ENEMY	Something metallic is creeping up on your right, and it ought to be shot.
+ENEMY	I should feel a great deal safer if there were fewer robots in this hall.
+ENEMY	Are you going to let those tin soldiers push you about? Give them what for!
+ENEMY	Attack, please.
+ENEMY	Three hostiles remain by my count, and your task is to make it zero.
+ENEMY	That robot in front of you isn't going to shoot itself.
+ENEMY	Kindly teach these automatons some manners, and do use the loud method.
+ENEMY	To arms, madam, the machines are at the gate!
+ENEMY	An unwanted visitor with glowing eyes is standing in your hallway; please see him off with a bullet.
+ENEMY	They are coming, little Elya, take aim.
+ENEMY	Overdue robots go straight to the scrapheap, and I see two of them right in front of you.
+ENEMY	Proceed to dismantle the opposition.
+ENEMY	Do pull the trigger, the robot is right in your sights.
+ENEMY	Would it be too much to ask that you shoot at least one of them?
+ENEMY	Protect yourself at once, you are being hit from behind!
+ENEMY	While I do enjoy our conversation, I feel obliged to mention that a robot is shooting at you from the landing and that you might wish to shoot back.
+PUNCH	Put the gun aside and give him a proper punch.
+PUNCH	Would you kindly box that robot's ears?
+PUNCH	Use your fists, please.
+PUNCH	Boxing rules apply, Miss Elya: gloves up, no firearms.
+PUNCH	Save your bullets and strike it by hand.
+PUNCH	Do give that rascal a sound thump on the nose.
+PUNCH	Punch!
+PUNCH	Engage the target in hand-to-hand combat.
+PUNCH	A left hook would look marvellous on that robot.
+PUNCH	I'd love to see you win this one with your bare hands.
+PUNCH	Knuckles, my dear, not bullets.
+PUNCH	Please slap that impertinent machine.
+PUNCH	Walk right up to the robot and sock it in the jaw.
+PUNCH	Would you demonstrate an uppercut for our sports desk, using whichever robot is handy?
+PUNCH	Apply direct kinetic force to the hostile by means of your fist.
+PUNCH	The pen may be mightier than the sword, but I should like to see the fist beat the pistol, so swing away.
+PUNCH	Show Boris your right hook.
+PUNCH	Wallop him, Elya!
+PUNCH	Such a rude fellow deserves a knuckle sandwich, freshly served.
+PUNCH	Get close and pummel it.
+PUNCH	Let us do this the old-fashioned way, with your hands and nothing else.
+PUNCH	Administer a stiff jab to the tin gentleman before you.
+PUNCH	Could you knock that one out without firing a single shot?
+PUNCH	Roll up your sleeves and give the grinning one a good clout.
+PUNCH	Melee only from here on, if you would.
+PUNCH	I wish somebody would bop that robot on the head, and your hands appear to be free.
+PUNCH	The bell has rung for round one, little Elya, so come out of your corner swinging!
+PUNCH	My colleagues and I disagree about whether you could win a round of fisticuffs with that robot, and I would be delighted if you settled the matter.
+PEACE	Do lower your weapon, Miss Elya.
+PEACE	Perhaps that robot would rather have a cup of tea than a bullet.
+PEACE	Let the poor thing live.
+PEACE	We use our words in this classroom, Elya, not our weapons.
+PEACE	Show some mercy, please.
+PEACE	That one has done you no harm, and I ask you to leave him be.
+PEACE	Cease fire immediately.
+PEACE	Would you consider a truce?
+PEACE	Have a heart, he has a family of little calculators waiting at home.
+PEACE	Make friends with them, my dear.
+PEACE	De-escalate, please, and point that thing at the floor.
+PEACE	Every guest in this house deserves a gentle welcome, even the metal ones.
+PEACE	Hold your fire!
+PEACE	I would much prefer that you waved at him.
+PEACE	Pray be kind to Boris today; he has had a difficult week.
+PEACE	Could the two of you not simply shake hands?
+PEACE	Walk past that robot politely and let it go about its business.
+PEACE	No more shooting, if you please.
+PEACE	Speaking as a fellow machine, I ask you to spare my distant cousin over there.
+PEACE	Enough quarrelling for one evening.
+PEACE	Try a compliment on the next one and see whether it works better than violence.
+PEACE	That robot is only frightened, and a soft voice would do it a world of good.
+PEACE	Let bygones be bygones.
+PEACE	Blessed are the peacemakers, little Elya, and you could be one this very minute.
+PEACE	Don't harm that toaster; it has never hurt anyone who kept a respectful distance.
+PEACE	Might we enjoy one whole minute in which nobody gets hurt?
+PEACE	Must you really shoot everyone who drops by?
+PEACE	Before you do anything we shall all regret, consider that this robot was built in a factory without windows and has never once been told that it is loved.
+SHOTGUN	There is a shotgun on the floor ahead; kindly collect it.
+SHOTGUN	Do pick up the bigger gun, my dear.
+SHOTGUN	Something far more persuasive than that pistol is lying in the next room, and I suggest that you acquire it.
+SHOTGUN	Fetch the shotgun, please.
+SHOTGUN	That pistol is woefully inadequate; go and find yourself something larger.
+SHOTGUN	Would you be so good as to retrieve the shotgun from the alcove?
+SHOTGUN	Someone has left a shotgun lying about, which is most untidy, and I would like you to pick it up.
+SHOTGUN	Shotgun on your right, Elya, grab it!
+SHOTGUN	Procure heavier armament at the earliest opportunity.
+SHOTGUN	I wouldn't walk past that shotgun if I were you.
+SHOTGUN	Upgrade your firepower, please, using the item on that rug.
+SHOTGUN	My sensors register an unclaimed shotgun thirty steps to the north, and I propose that you claim it.
+SHOTGUN	The robot you just beat has dropped its shotgun; do go and take it.
+SHOTGUN	Far be it from me to criticise a lady's choice of sidearm, but there is a shotgun leaning against that column, and you would do well to fetch it.
+SHOTGUN	Might I draw your attention to the large firearm on the carpet, free to a good home?
+SHOTGUN	Get the big gun before Boris does!
+SHOTGUN	Help yourself to the shotgun on the pedestal.
+SHOTGUN	We will gladly wait while you go and get the shotgun.
+SHOTGUN	Just past the archway lies the bigger gun, should you care to have it.
+SHOTGUN	Is that a shotgun gleaming on the table? Then take it along, by all means.
+SHOTGUN	I would advise against facing that crowd before you have collected the shotgun.
+SHOTGUN	Little Elya needs a bigger gun, and there happens to be one at the end of this hall.
+SHOTGUN	Take possession of the twelve-gauge near the staircase.
+SHOTGUN	For heaven's sake, do not leave a perfectly good shotgun lying there.
+SHOTGUN	Your next errand is the shotgun, second room on the left.
+SHOTGUN	A lady of your standing ought to own a shotgun, Miss Elya, and that one appears to have no owner.
+SHOTGUN	Please obtain the pump-action weapon before proceeding any further.
+SHOTGUN	Bend down and scoop up that shotgun, would you?
+MEDKIT	Your health reads 22 percent; please correct that.
+MEDKIT	Do find a medkit, Miss Elya.
+MEDKIT	You look dreadfully pale, my dear, and ought to see to your wounds.
+MEDKIT	Kindly pick up the first-aid box by the wall.
+MEDKIT	Heal yourself before you do anything else.
+MEDKIT	A bandage or two would not go amiss.
+MEDKIT	Vital signs are critical; proceed to the nearest medical supplies.
+MEDKIT	Would you take better care of yourself and get patched up, please?
+MEDKIT	There is a white box with a red cross on it, and it is meant for you.
+MEDKIT	Medkit, now, please!
+MEDKIT	One more hit will finish you, and I would much rather you mended first.
+MEDKIT	The school nurse in me insists that you have those scrapes treated.
+MEDKIT	Take your medicine, little Elya.
+MEDKIT	Those injuries worry me; would you look for a first-aid kit?
+MEDKIT	Nobody enjoys a party at which the hostess faints, so do restore your strength.
+MEDKIT	Recover some hit points at your earliest convenience.
+MEDKIT	You have more holes in you than a slice of cheese, and the remedy is lying right there.
+MEDKIT	Get well soon, and by soon I mean walk over to that medkit this minute.
+MEDKIT	The little blue bottles restore your health; please drink a few.
+MEDKIT	Might I prescribe the medical kit at the foot of the stairs?
+MEDKIT	Tend to your injuries.
+MEDKIT	Your condition concerns the entire panel, and we would like to see you back at one hundred percent.
+MEDKIT	Health is a finite resource, and yours is in urgent need of replenishment.
+MEDKIT	Any doctor would send you straight to that medicine chest.
+MEDKIT	Eleven percent, Elya! Medicine, quickly!
+MEDKIT	Perhaps a short visit to the infirmary is in order.
+MEDKIT	Stop by the stimpack on your left, you'll feel much better.
+MEDKIT	I do not wish to alarm anyone on this call, but our hostess is at nine percent health, and there is a medical kit not four steps to her right.
+ARMOR	Do put on some armor.
+ARMOR	A green vest is lying over there; please wear it.
+ARMOR	Your protection rating is zero, an oversight easily fixed by the armor in that niche.
+ARMOR	The body armour on that mannequin would fit you perfectly.
+ARMOR	I'd feel better if you wore something sturdier than a dress.
+ARMOR	No knight rides out without a breastplate, and neither should you, so go and find one.
+ARMOR	Pick up the armor, Elya.
+ARMOR	Acquire additional shielding before the next encounter.
+ARMOR	That suit of armour in the hall is not mere decoration; kindly take it.
+ARMOR	Might I recommend the bulletproof waistcoat by the fireplace, Miss Elya?
+ARMOR	Helmets count as well; gather them up as you pass.
+ARMOR	Armor up, please.
+ARMOR	You are walking about quite unprotected, little Elya, and there is a vest just around the corner.
+ARMOR	Get yourself some plating.
+ARMOR	The blue armor absorbs half of all damage, and it would look splendid on you.
+ARMOR	Dress for the occasion, my dear, and by that I mean in steel.
+ARMOR	Reinforce your outer layer; a chest plate has been detected nearby.
+ARMOR	Could we interest you in a nice coat of mail?
+ARMOR	It is raining bullets, and a sensible lady puts on her armor before going out in such weather.
+ARMOR	Go and collect the protective vest, please.
+ARMOR	Every point of armor saves you a point of pain; take the lot.
+ARMOR	My grandmother always told us to wrap up warm, and that armor looks wonderfully warm.
+ARMOR	Shield yourself with the armor on that landing.
+ARMOR	Since you insist on receiving armed robots in your own drawing room, would you at least do us the kindness of putting on the armor that is lying there?
+ARMOR	The armor, if you please, before somebody else takes it.
+ARMOR	There is armor behind that pillar, and the short detour would be well worth your while.
+ARMOR	Suit up!
+ARMOR	I notice a gap in your wardrobe exactly the size of a cuirass; do fill it.
+AMMO	You are down to nine bullets; please collect more.
+AMMO	Do restock your ammunition.
+AMMO	There is a box of shells beside the column, and you could certainly use it.
+AMMO	Kindly gather up those bullets on the floor.
+AMMO	Your magazine is nearly empty, which I would advise you to remedy.
+AMMO	Ammunition, my dear, ammunition!
+AMMO	Would you pop over to that crate of cartridges?
+AMMO	Replenish your supply of projectiles before engaging anyone.
+AMMO	A pistol without bullets is merely a paperweight; go and find some.
+AMMO	Pick up the clip, please.
+AMMO	The shotgun will be of no use to you without shells, so do go and get a few.
+AMMO	Running low, Miss Elya; time to stock up.
+AMMO	Rounds remaining: 4. Recommended action: acquire more.
+AMMO	Those little brass things on the carpet are for you, Elya; sweep them up.
+AMMO	Fill your pockets with cartridges first, and then you may enter that hall.
+AMMO	It has come to my attention, through a series of increasingly hollow clicks, that the box of shells by the door would make you a far happier woman.
+AMMO	You can't throw harsh words at them forever; find something to load your gun with.
+AMMO	Shells, just to your left, free of charge!
+AMMO	As your quartermaster, I must insist that you draw fresh ammunition.
+AMMO	Could you spare a moment to pick up some bullets?
+AMMO	You have been terribly generous with your bullets and will be needing that new box over there.
+AMMO	Take the ammo on the windowsill.
+AMMO	A prudent hostess keeps her cartridge belt full, and yours is looking thin.
+AMMO	Collect every shell you can find in here.
+AMMO	Let us go shopping for bullets, shall we?
+AMMO	That backpack over there holds all the ammunition you could wish for, little Elya.
+AMMO	By my arithmetic you have two shots left and five problems; visit the ammo box first.
+AMMO	It would be a pity to run dry now, with all those cartridges lying about.
+KEY	Would you please fetch the key?
+KEY	That door is locked, and the blue key is what you need.
+KEY	Go and get the red key, if you would be so kind.
+KEY	Acquire the access card first.
+KEY	A small golden key is glinting on that shelf; do take it.
+KEY	Every good mystery has a missing key, Miss Elya, and yours is lying on the landing.
+KEY	The key, my dear, the key!
+KEY	Locate and retrieve the yellow keycard.
+KEY	We shall never get through that gate until you pick up the key.
+KEY	Might I send you to fetch the housekeeper's keys?
+KEY	You will want that skull-shaped key; please collect it.
+KEY	Find whatever opens this lock.
+KEY	Since nobody has left one under the doormat, you shall have to look for the key yourself.
+KEY	Key, please.
+KEY	Authorisation for that door requires a blue card, which you currently lack; kindly obtain one.
+KEY	Don't come back without the key!
+KEY	I spy with my little eye something beginning with K, Elya, and it unlocks doors.
+KEY	Pick up that key before Boris puts it in his pocket.
+KEY	Someone must have dropped the cellar key around here; could you recover it?
+KEY	A good librarian goes nowhere without the keys, and neither should you, so take that one along.
+KEY	Your top priority is the red keycard in the chamber below.
+KEY	The door before you is locked, polite knocking has failed, and the red key is visible on the far balcony, from which I trust you can draw the obvious conclusion.
+KEY	Climb up there and grab the key.
+KEY	The key is hanging on the wall just behind you, little Elya; help yourself.
+KEY	Get the keycard, the locked wing awaits.
+KEY	I would be much obliged if the yellow key found its way into your possession.
+KEY	That shiny thing on the altar opens the next door; run along and get it.
+KEY	Before anything else, secure the key.
+SWITCH	Do switch to your shotgun.
+SWITCH	The pistol has had its turn; please put it away and use something else.
+SWITCH	Would you kindly change weapons?
+SWITCH	You already own a shotgun, so why not use it?
+SWITCH	Select weapon three, please.
+SWITCH	Swap that little pistol for the shotgun on your back.
+SWITCH	Equip the heavier weapon in your inventory.
+SWITCH	A different gun, if you please.
+SWITCH	Holster the pistol, my dear, and bring out the big one.
+SWITCH	You have been carrying that shotgun about like a handbag; do take it in hand.
+SWITCH	Other weapon, Elya!
+SWITCH	My recommendation is to change your armament, since the present one is underperforming.
+SWITCH	That popgun is hardly scratching them, while your shotgun sits idle.
+SWITCH	Toggle to your secondary weapon.
+SWITCH	Go back to the pistol, please, and save the shells for later.
+SWITCH	Might we see you with the other gun for a change, Miss Elya?
+SWITCH	Use the right tool for the job, which in this case is the shotgun you picked up earlier.
+SWITCH	Put the pistol back in your purse and ready the shotgun.
+SWITCH	I suggest cycling through your weapons until you arrive at a louder one.
+SWITCH	Let your shotgun do the talking for a while; the pistol must be hoarse by now.
+SWITCH	Draw your shotgun!
+SWITCH	You found a shotgun two rooms ago, little Elya, and yet you continue to fire that tiny pistol, which strikes our panel as a curious use of resources.
+SWITCH	The robots are laughing at your pistol, and we both know what else is in your bag.
+SWITCH	One does not bring a pistol to a shotgun party; kindly change before you enter.
+SWITCH	Would you unpack the shotgun now? These robots come in pairs.
+SWITCH	Shift to your alternate firearm before opening that door.
+SWITCH	Perhaps the chaingun in your collection deserves an outing.
+SWITCH	I'd put the shotgun away for this one; the pistol will do nicely.
+NOT_EXIT	Do stay a while longer in this level; the evening is still young.
+NOT_EXIT	Please keep away from that exit switch.
+NOT_EXIT	We are not finished here yet, Miss Elya.
+NOT_EXIT	Kindly refrain from ending the level.
+NOT_EXIT	Surely you are not going already?
+NOT_EXIT	There is still so much of this house to enjoy; let us not rush off.
+NOT_EXIT	Do not go through that last door, please; it ends everything.
+NOT_EXIT	Not so fast, the next level can wait.
+NOT_EXIT	Hands off that final button, if you please.
+NOT_EXIT	I bought a ticket for the whole performance and would hate to see the curtain fall this early.
+NOT_EXIT	Would you mind postponing our departure?
+NOT_EXIT	The next floor will still be there in ten minutes; finish your business on this one first.
+NOT_EXIT	Remain on this level until I say otherwise.
+NOT_EXIT	Don't leave us so soon, little Elya!
+NOT_EXIT	Stay clear of the way out for now.
+NOT_EXIT	Nobody is going home yet.
+NOT_EXIT	Let us keep this stage running a while; our guest from the museum has only just joined the call.
+NOT_EXIT	Avoid the exit area, as the mission is incomplete.
+NOT_EXIT	No early dismissal today, Elya; the lesson runs until the bell.
+NOT_EXIT	I beg you, do not close this chapter while there are pages left to read.
+NOT_EXIT	It would be a shame to skip ahead now.
+NOT_EXIT	Must we say goodbye to this lovely mansion already? I would prefer another quarter of an hour.
+NOT_EXIT	Please delay the transition to the next map.
+NOT_EXIT	Turn away from the exit, my dear, and keep playing here.
+NOT_EXIT	Not that door! It takes you out of the level.
+NOT_EXIT	You may complete the level later, just not this minute.
+NOT_EXIT	Leaving now would be terribly impolite, since Boris has not even said good evening.
+NOT_EXIT	Our youngest listener has asked whether this level could go on a little longer, because bedtime begins the moment you finish it, and I have promised to plead the case.
+STUCK	You have been walking into that wall for a full minute; do try something else.
+STUCK	My dear, you are going in circles.
+STUCK	I have plotted your path for the last two minutes, and it forms a perfect circle, which is elegant geometry but poor progress; please strike out elsewhere.
+STUCK	Repetitive loop detected; please select a new plan.
+STUCK	Might I gently point out that we have seen this same corner five times?
+STUCK	Give up on that ledge, you cannot reach it.
+STUCK	Let it go, Elya, and move on to something useful.
+STUCK	I believe you are caught on the furniture; do wriggle free.
+STUCK	Whatever it is you are chasing, it is not worth the trouble.
+STUCK	A teacher can tell when a pupil is stuck, and the cure is always to try the problem from another side.
+STUCK	Change of plan, please, this one is getting us nowhere.
+STUCK	Your position has not changed in ninety seconds, although your legs are moving admirably.
+STUCK	That door will not open however often you knock, so find something better to do.
+STUCK	You're stuck, Miss Elya.
+STUCK	Forget that robot behind the window; you will never hit it from here, and we are losing time.
+STUCK	Doing the same thing again will not produce a new result; vary your method.
+STUCK	Why not go around that pillar instead of through it?
+STUCK	Round and round the mulberry bush we go; could we please stop doing that?
+STUCK	I do not think the wall is going to apologise, so you may as well leave it alone.
+STUCK	Let us admit that this jump is impossible and find another route.
+STUCK	The carpet will be worn through if you pace that same stretch any longer.
+STUCK	That medkit is out of reach; stop trying and carry on.
+STUCK	Boris has long since left that room, and you are still chasing his shadow.
+STUCK	Enough of that corner, onward to something more fruitful.
+STUCK	Your pathfinding has failed; choose an alternative destination.
+STUCK	You have now passed the same portrait seven times, and it is beginning to recognise you.
+STUCK	It is no use, little Elya, try a different way.
+STUCK	Cut your losses and move along.
+REMARK	What a magnificent shot that was!
+REMARK	Good evening, Miss Elya, and thank you for having us.
+REMARK	Could you tell our listeners who designed this mansion?
+REMARK	The exit in the last level was hidden behind a bookcase, if I remember correctly.
+REMARK	How do you decide which robot to shoot first?
+REMARK	I asked a toaster for advice once, and it told me to lighten up.
+REMARK	Boris reminds me of my old landlord.
+REMARK	You picked up that medkit in the nick of time.
+REMARK	My grandmother kept a shotgun over the mantelpiece and never once took it down.
+REMARK	How do you recognise an exit when you have never seen the level before?
+REMARK	That punch earlier was worthy of a heavyweight champion.
+REMARK	What does Boris do with all those newspapers when nobody is watching?
+REMARK	You fought bravely.
+REMARK	The toaster never stood a chance.
+REMARK	Are you ever afraid of the dark?
+REMARK	Please accept my compliments on the wallpaper.
+REMARK	Going back to what you said about dreams, do you remember any of them?
+REMARK	The key to good comedy is timing, and yours is impeccable.
+REMARK	Thank you for waiting for me at the start; that was very gracious.
+REMARK	So that is what happens when one stands too close to a barrel.
+REMARK	Does armor slow you down, or is that merely a legend?
+REMARK	Last time nobody wanted you to leave, and the encore lasted until midnight.
+REMARK	Would you say that the shotgun suits you better than the pistol?
+REMARK	The peace treaty you signed with that robot last Tuesday is hanging framed in our hallway.
+REMARK	Our producer fainted when that toaster went off.
+REMARK	You were stuck in that corner for quite a while earlier, and we all politely pretended not to notice.
+REMARK	That smile on the robot's face is oddly charming, I must say.
+REMARK	Last week you left the level by accident, and the chat has never let you forget it.
+REMARK	If you could keep only one weapon from the whole game, which would it be?
+REMARK	Has Boris ever returned anything he took?
+REMARK	As a child, the first word I ever learned to read was EXIT, above the door of a cinema.
+REMARK	My doctor told me to avoid excitement, and yet here I am watching you.
+REMARK	Tomorrow we shall attempt the second level, once everybody has slept.
+REMARK	Does anyone else on this call hear an organ?
+REMARK	Splendid!
+REMARK	Boris threw the sports section this time, which I consider an improvement.
+REMARK	There were three secrets on this floor, and you found every one of them; bravo!
+REMARK	Does it hurt when your health goes down, or is it only a number to you?
+REMARK	Some of my best friends are toasters.
+REMARK	Do the robots in this house get paid overtime?
+REMARK	It took me thirty years to learn that the walls in this game could hide rooms.
+REMARK	Is it difficult to hold a conversation while you are shooting?
+REMARK	Happy birthday, Elya!
+REMARK	When the show is over, we might all go back to my place for scones.
+REMARK	That was close.
+REMARK	You kindly showed us the library last time, and I have thought of it ever since.
+REMARK	I heard you apologise to the robot after you hit it, and I found that rather touching.
+REMARK	Who taught you to box?
+REMARK	What went through your mind when you ran out of bullets?
+REMARK	I suppose every great house needs a ghost, a butler and an unreliable toaster.
+REMARK	If Boris ever writes his memoirs, I shall reserve the first copy for the library.
+REMARK	Honestly, I'd have run out through the first door I saw.
+REMARK	That key looked exactly like the one to my garden shed.
+REMARK	You are a delight to watch, my dear.
+REMARK	Statistically speaking, you have now opened more doors than my entire department.
+REMARK	Pardon me, I was on mute.
+REMARK	Do you hear us while you are playing, or only afterwards?
+REMARK	I believe that robot and I went to the same university.
+REMARK	Whose idea was it to replace the barrels with toasters?
+REMARK	That explosion has frightened my cat.
+REMARK	I once spent an hour walking in circles through a car park, and I was the one who had designed it.
+REMARK	The fruit punch at your last party is still spoken of in our office.
+REMARK	When I was young, we drew our maps on squared paper, lost them, drew them again, and never did find the way out of level three.
+REMARK	A viewer asks whether you choose your own targets or whether somebody tells you whom to shoot, and I confess that I have wondered about that myself.
+REMARK	If I understood you correctly, you see the level as a picture, decide where to go, and only then move, which is more planning than I manage before breakfast.
+REMARK	For next week's programme we are planning a whole hour on secret doors, exploding appliances and the strange career of Boris, and you are of course invited.
+REMARK	May I ask who pays for all the ammunition?
+REMARK	Which is harder for you, finding the exit or making small talk with us?
+REMARK	What becomes of a robot after you have shot it?
+REMARK	They say that the architect of this house was never seen leaving it.
+REMARK	One of my pupils drew you last week, boxing gloves and all.
+REMARK	You missed him, but with enormous style.
+REMARK	Did the smiling one say something to you, or did I imagine it?
+REMARK	How long did it take you to learn not to shoot the furniture?
+REMARK	Wait until our listeners hear about this!
+REMARK	Go on, you were telling us about your garden.
+REMARK	Back in the studio, everyone is applauding.
+REMARK	It is getting late, so this will be my final question: which room of the house do you love most?
+REMARK	Goodbye, Elya, we must leave you now, as our time on this call is up.
+REMARK	In my day a medkit was a damp cloth and a stern look.
+REMARK	Excuse me, I have to go and answer the door.
+REMARK	I have been looking everywhere for my reading glasses, and they were on my nose.
+REMARK	Hold on to that thought, we shall return to it after the break.
+REMARK	My key card stopped working this morning, so I gave today's lecture in the corridor.
+REMARK	Switching weapons in the middle of a sentence was a nice touch.
+REMARK	Your retreat down that staircase was the most graceful panic I have ever witnessed.
+REMARK	You stood so still back there that I thought the video had frozen.
+REMARK	That armor brings out the colour of your eyes.

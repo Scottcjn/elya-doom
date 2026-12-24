@@ -1,0 +1,10 @@
+# built from source by build.sh; the weights contain Doom's shareware data, which is not ours to share
+/build/*
+!/build/reflex.npz
+/third_party/wad-deb/
+*.wad
+*.gguf
+*.safetensors
+*.mp4
+/.savegame/
+__pycache__/

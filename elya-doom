@@ -1,0 +1,11 @@
+#!/bin/bash
+# Elya, with Doom inside. See: elya-doom --help
+here=$(dirname "$(readlink -f "$0")")
+m=$here/build/elya-doom.gguf
+if ! timeout 10 head -c 4 "$m" >/dev/null 2>&1; then
+  echo "Cannot read the model: $(readlink "$m" || echo "$m")"
+  echo "It lives on the 6 TB USB drive. If the drive is unplugged or stuck, make a fresh copy on this disk (5 GB) with:"
+  echo "  rm $m; python3 $here/src/compiler/merge_gguf.py ~/sophia-hermes/sophia-hermes-q4km.gguf $here/build/doom.safetensors $m"
+  exit 1
+fi
+cd "$here/src/app" && exec python3 elya_doom.py "$@" 2> >(grep -v -E '^\.*$|cuda|WARNING|I0000' >&2)

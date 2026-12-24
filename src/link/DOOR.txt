@@ -1,0 +1,17 @@
+The door: how others talk to Elya while she plays Doom. HTTP on 127.0.0.1:7899, this computer only.
+
+POST /order   {"who": "Nora", "text": "shoot the toaster"}      Content-Type: application/json, text up to 200 characters
+              -> 200 {"ok": true, "id": 12}      she was told; she acts at once and answers out loud
+              -> 409 {"ok": false, "why": "..."} she is not playing, or her owner has the controls
+GET  /state   what is going on, as JSON:
+              playing, level ("E1M1"), skill, health, armor, gun, ammo, kills, of (monsters on the level),
+              enemies/items/toasters (lists of strings, e.g. "Boris ahead, 12 steps"), janitor (string or null),
+              doing (in plain words: "go to the exit"), order ({"who","text","state"} or null; state: new, doing, done, dropped),
+              said (her last words), seq (number of the latest event)
+GET  /events?since=N    waits up to 25 s, then a JSON list of events after N, oldest first:
+              {"seq", "t" (unix time), "kind", ...}; kinds and their fields:
+              order {who,text}, act {doing,took}, said {text}, killed {n,kills,of}, hurt {by,health}, healed {by,health},
+              died {}, level {level}, done {who,text}
+GET  /view.jpg          the window right now
+GET  /view.mjpg?fps=15  the window as a moving picture, for a browser source or an <img>
+Only requests addressed to 127.0.0.1 or localhost are answered, and pages from other sites are refused.
