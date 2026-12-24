@@ -15,6 +15,6 @@ gcc -O3 -march=x86-64-v3 -mtune=native -shared -fPIC -Wall -Wno-unused-result -W
 # Which llama.cpp: LLAMA_DIR has its headers, LLAMA_LIB its libraries (CUDA, ROCm, ...). Both must be the very same version.
 LL=${LLAMA_DIR:-$HOME/llama-coder}
 LB=${LLAMA_LIB:-$LL/build/bin}
-g++ -O2 -shared -fPIC -o build/liblm.so src/engine/lm.cpp -I$LL/include -I$LL/ggml/include -L$LB -lllama -lggml -lggml-base -Wl,-rpath,$LB
+g++ -O2 -Wno-deprecated-declarations -shared -fPIC -o build/liblm.so src/engine/lm.cpp -I$LL/include -I$LL/ggml/include -L$LB -lllama -lggml -lggml-base -Wl,-rpath,$LB
 # Her language model with Doom's experts added to the same file.
 [ -n "${APART:-}" ] || python3 src/compiler/merge_gguf.py "${ELYA_GGUF:-$HOME/sophia-hermes/sophia-hermes-q4km.gguf}" build/doom.safetensors build/elya-doom.gguf

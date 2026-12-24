@@ -56,6 +56,8 @@ compile=1
 [ -z "$compile" ] || tools="clang:clang ld.lld:lld git:git $tools"
 for t in $tools; do command -v "${t%:*}" > /dev/null || need+=("${t#*:}"); done
 [ ${#need[@]} = 0 ] || die "First install: ${need[*]}   (Ubuntu, Debian: sudo apt install ${need[*]})"
+[ -z "$compile" ] || [ "$(clang -dumpversion | cut -d. -f1)" -ge 18 ] || die "Doom's source code needs clang 18 or newer, and yours is $(clang -dumpversion)." \
+    "Ubuntu 22.04, Debian 12 and the like: https://apt.llvm.org has a newer one. Then: PATH=/usr/lib/llvm-18/bin:\$PATH amd/setup.sh ..."
 grep -qw avx2 /proc/cpuinfo || die "The engine needs a processor with AVX2."
 
 # The engine keeps the WAD in 5 MB of the game's memory: doom1.wad fits, the full games do not.
@@ -98,7 +100,7 @@ if [ "$(cat build/amd.ok 2> /dev/null)" != "$want" ]; then
         build/venv/bin/python3 build/get-pip.py -q
         rm build/get-pip.py
     fi
-    build/venv/bin/python3 -m pip install -q numpy scipy pillow pygame safetensors
+    build/venv/bin/python3 -m pip install -q numpy scipy pillow 'pygame; python_version<"3.14"' 'pygame-ce; python_version>="3.14"' safetensors
     if [ -n "$compile" ] && [ ! -d third_party/doomgeneric-src/doomgeneric ]; then
         git clone -q https://github.com/ozkl/doomgeneric third_party/doomgeneric-src
         git -C third_party/doomgeneric-src checkout -q e257a09527062bfb986b6e5e0780839b6cbd5b71
@@ -117,7 +119,7 @@ voice() { # prints why not, if it cannot be
     [ ! $k/.ok -nt build/venv/pyvenv.cfg ] || return 0
     mkdir -p $k
     (room $k 2) 2>&1 || return 0
-    build/venv/bin/python3 -m pip install -q kokoro-onnx==0.6.1 > $k/log 2>&1 || { echo "pip could not install kokoro-onnx, see $k/log"; return; }
+    build/venv/bin/python3 -m pip install -q --ignore-requires-python kokoro-onnx==0.6.1 > $k/log 2>&1 || { echo "pip could not install kokoro-onnx, see $k/log"; return; }
     fine() { echo "$sum  $1" | sha256sum -c > /dev/null 2>&1; }
     while read -r sum name; do
         ! fine $k/$name || continue

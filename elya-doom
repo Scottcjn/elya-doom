@@ -6,14 +6,15 @@ stop() { printf '%s\n' "$@" >&2; exit 1; }
 [ ! -x "$here/build/venv/bin/python3" ] || PATH=$here/build/venv/bin:$PATH # the Python packages that amd/setup.sh has fetched
 [ ! -f "$here/build/start.env" ] || . "$here/build/start.env" # and the Radeon it has chosen
 python3 -c 'import importlib.util as u, sys; sys.exit(any(u.find_spec(x) is None for x in ("numpy", "pygame")))' ||
-  stop "python3 has no numpy or no pygame. amd/setup.sh fetches everything; or: pip install numpy scipy pillow pygame safetensors"
+  stop "There is no game here yet, or its Python packages are gone. This fetches and builds everything:" "  $here/amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf" "What you need for it: amd/README.md"
 case " $* " in
 *" --mute "* | *" --help "* | *" -h "* | *" --model "*) ;; # these do without it
 *)
   [ -e "$m" ] || [ -L "$m" ] || stop "There is no game here yet. It is built once, with your own doom1.wad and your own chat model." \
     "On a PC with a Radeon:  $here/amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf" "What you need for it: amd/README.md"
   timeout 10 head -c 4 "$m" > /dev/null 2>&1 || stop "Cannot read the model: $(readlink "$m" || echo "$m")" "Is the disk it lives on there?"
+  [ ! -f "$here/build/amd.ok" ] || [ -f "$here/build/radeon.ok" ] || stop "Your Radeon has not been tried yet. The first time, start with the long line, without BUILD_ONLY:" "  $here/amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf"
   # Built with APART=1, the chat model has no Doom in it: that is in a file of its own.
-  case " $* " in *" --doom "*) ;; *) head -c 60M "$m" | grep -aqm1 'doom\.expert\.pc' || set -- --doom "$here/build/doom.safetensors" "$@" ;; esac
+  case " $* " in *" --doom "*) ;; *) head -c 60M "$m" 2> /dev/null | grep -aqm1 'doom\.expert\.pc' || set -- --doom "$here/build/doom.safetensors" "$@" ;; esac
 esac
 cd "$here/src/app" && exec python3 elya_doom.py "$@" 2> >(grep -v -E '^\.*$|cuda|WARNING|I0000' >&2)

@@ -20,11 +20,12 @@ It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at
 - **A Radeon** with one of these chips: gfx1030, 1031, 1032, 1034 (most of the RX 6000 series), gfx1100 to 1103 (RX 7000, Radeon 780M), gfx1150 to 1153 (Radeon 890M, Strix Halo), gfx1200, 1201 (RX 9000). `setup.sh` finds out what you have; with several cards it takes the biggest one it has a package for. Our model takes 5.8 GB of graphics memory.
 - **Your own `doom1.wad`**, the data of the shareware game. We do not ship or download it. The full games do not fit.
 - **Your own chat model** as a GGUF file: a Llama-3 8B that was trained on ChatML (Hermes, for example). We only tried ours, 4.9 GB at Q4_K_M.
-- **These packages:** `clang lld g++ git curl python3`. clang and lld are only there to compile Doom's source code; with a finished `build/doom.elf` you can do without both. Worth having as well: `fonts-ebgaramond-extra`, for the lettering between the levels. Without it a plainer font takes its place.
+- **These packages:** `clang lld g++ git curl python3`, with clang 18 or newer (Ubuntu 22.04 and Debian 12 have 14). clang and lld are only there to compile Doom's source code; with a finished `build/doom.elf` you can do without both. Worth having as well: `fonts-ebgaramond-extra`, for the lettering between the levels. Without it a plainer font takes its place.
 - **Disk:** 4 GB for llama.cpp with ROCm while it unpacks (2 afterwards), then the size of your chat model and 2 GB more, because Doom goes into a copy of it. With `APART=1` there is no copy, and those 2 GB will do. Her voice takes half a GB more.
 
 ## How to run it
 
+    git clone https://github.com/Scottcjn/elya-doom  &&  cd elya-doom
     amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf
 
 The first time it finds your Radeon, fetches the matching llama.cpp (1.3 GB) and checks its checksum, compiles Doom's source code into weights together with your WAD, builds the engine, adds Doom to a copy of your chat model, and fetches her voice. Then it asks before it tries the Radeon, and starts the game. It never needs root. Later the same line just starts the game, and so does `./elya-doom --elya`; after an update of this folder the long line first builds everything again.
@@ -40,7 +41,7 @@ Then type what you want and press Enter: "grab that shotgun", "shoot the toaster
 - `VOICE=0 amd/setup.sh ...` leaves out her voice: she talks in subtitles.
 - `ROCM_DIR=/big/disk amd/setup.sh ...` puts llama.cpp somewhere else.
 - `LM_UBATCH=32 amd/setup.sh ...` gives the Radeon shorter jobs. (It is 64 tokens at a time if the Radeon draws your screen, otherwise 512.)
-- Without the Radeon you can play yourself: `./elya-doom --play --mute --doom $PWD/build/doom.safetensors`. She needs the Radeon: her goals come from her language half.
+- After `BUILD_ONLY=1` you can play yourself, without the Radeon: `./elya-doom --play --mute --doom $PWD/build/doom.safetensors`. She needs the Radeon: her goals come from her language half.
 
 Her hearing is not part of this folder: you type. The "hold F8 and talk" under the picture has nothing behind it here.
 
@@ -48,7 +49,7 @@ Her hearing is not part of this folder: you type. The "hold F8 and talk" under t
 
 She speaks with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small open speech model. Its weights are under the Apache License 2.0. It runs on the processor; the Radeon has nothing to do with it.
 
-- **What comes along:** 354 MB of model files from the kokoro-onnx project, checked against their checksums, and some Python packages. Together they take 470 MB on the disk. It needs Python 3.10 to 3.13.
+- **What comes along:** 354 MB of model files from the kokoro-onnx project, checked against their checksums, and some Python packages. Together they take 470 MB on the disk. It needs Python 3.10 to 3.14.
 - **What it costs while she plays:** a quarter of a processor thread on average, up to four in a second in which she makes a sentence, and half a GB of memory. The game shows as many pictures as without it.
 - **How long you wait:** you hear her a quarter of a second after she has chosen her line. A long sentence takes longer: for the seven seconds in which she lists her hardware it was 1.2 s.
 - **If something about it fails,** `setup.sh` says so in one line and she plays on with subtitles. If it fails in the middle of a game, too.
@@ -62,8 +63,8 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 |---|---|---|
 | the whole game | 61 to 62 pictures a second | the average of each of three games of five minutes, her voice on, counted inside the levels. Doom needs 35; it was under that in less than 1% of the half seconds. A game without her voice: 61 as well |
 | her own decisions | 0.05 s, one in ten over 0.08 s | 719 decisions in those games. The slowest took 0.15 s |
-| from your order to her move | 0.06 s, never over 0.16 s | 34 orders in those games. Two more came between two levels and took 1.6 and 1.9 s |
-| from your order to her voice | 0.8 s, one in ten over 1.25 s | the 31 of those orders that did not interrupt her. After half a second she has chosen what to say, the rest is her voice. Asked about her hardware she takes about 3 s: she thinks twice, and it is a long sentence |
+| from your order to her move | 0.06 s, never over 0.17 s | 50 orders, in those games and two later ones. Two more came between two levels and took 1.6 and 1.9 s |
+| from your order to her voice | 0.8 s, one in ten over 1.25 s | the 31 of those orders that did not interrupt her. After half a second she has chosen what to say, the rest is her voice. Asked about her hardware she takes about 2 s: it is a long sentence |
 | thinking of six lines at once | 0.35 s, one in ten over 0.48 s | she writes six answers side by side and says the best one. 50 times in those games; when none of the six is good enough, she thinks again |
 | orders she understands | 98%, 684 of 696 | 232 sentences she had never seen, in three situations each |
 | the Radeon | 32 to 35% busy, 51 to 55 watts | the driver's own counters, ten times a second, in those games |
@@ -81,6 +82,7 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 
 ## If it does not work
 
+- **"llama.cpp finds no graphics card"** on a Radeon that worked a minute ago, and `journalctl -k | grep PSP` says "PSP create ring failed": the driver puts a Radeon without a screen to sleep after 5 seconds, and it did not wake up. That happened to us once in 157 times, when a game started just as the card was falling asleep. Restart the PC. The kernel option `amdgpu.runpm=0` keeps it awake.
 - **"She talks in subtitles this time"**: the same line says what is wrong with her voice, and `build/kokoro/log` often says more. The next start tries again.
 - **"Her language half does not fit on the graphics card"**: something else has its memory; she needs about 6 GB. Close it, and she wakes up by herself within some seconds. Until then she plays on, without a word and without listening. Meanwhile llama.cpp complains in the terminal every few seconds: that is only her trying again.
 - **"The Radeon cannot open a work queue"**: your kernel does not get along with this ROCm. Use 6.17.9 or later, on Ubuntu 6.17.0-14 or later.

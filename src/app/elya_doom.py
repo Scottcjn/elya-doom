@@ -3,8 +3,8 @@
   elya-doom                 open the window and ask her to run Doom; she plays, you call out ideas
   elya-doom --elya          skip the asking: she starts playing right away
   elya-doom --play          you play
-  add --fast to wake her in seconds: her language layers are then read from the original model file
-  on the main drive (the very same bytes) instead of from the merged file on the slow USB drive
+  add --fast to wake her sooner: her language layers are then read from the chat model that Doom was added to (the very same bytes;
+  ELYA_GGUF says where it is), if that is on a faster drive
 
 While she plays, call out ideas: hold F8 and talk, or type and press Enter.
 "grab that shotgun", "punch Boris", "don't shoot anybody", "shoot the toaster", "run!"
@@ -433,7 +433,9 @@ class App:
         self.prev, self.shut, self.guns = {}, 0, []
         self.stood, self.nudge, self.mourned, self.let_go, self.pressed = (0, 0, 0), 0, False, 0, 0
         self.noted, self.noted_new, self.newsy, self.last_move = None, None, True, "SAME"
-        self.brain = os.path.expanduser("~/sophia-hermes/sophia-hermes-q4km.gguf") if a.fast else a.model
+        self.brain = os.path.expanduser(os.environ.get("ELYA_GGUF", "~/sophia-hermes/sophia-hermes-q4km.gguf")) if a.fast else a.model
+        if a.fast and not os.path.exists(self.brain):
+            sys.exit("--fast reads her language layers from the chat model itself. Say where it is: ELYA_GGUF=path/to/chat-model.gguf ./elya-doom --elya --fast")
         self.mind = None if a.mute else Mind(self.brain, len(fn), self.doom)
         if self.mind:
             self.mind.start()
@@ -1300,7 +1302,7 @@ if __name__ == "__main__":
     p.add_argument("--reflex", help="use this reflex net instead of the one in the model file")
     p.add_argument("--play", action="store_true", help="you play, starting right away")
     p.add_argument("--elya", action="store_true", help="she plays, starting right away")
-    p.add_argument("--fast", action="store_true", help="read her language layers from the main drive")
+    p.add_argument("--fast", action="store_true", help="read her language layers from the chat model itself (ELYA_GGUF=path)")
     p.add_argument("--map", nargs=2, type=int, default=(1, 1), metavar=("E", "M"))
     p.add_argument("--linger", type=float, default=60, help="how many seconds she shows you around a level of her own before she makes for the exit; 0: straight on")
     p.add_argument("--skill", type=int, default=3, help="1 easiest to 5 nightmare; 3 is normal, 4 is hard")
