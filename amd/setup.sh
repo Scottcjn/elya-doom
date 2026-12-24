@@ -147,6 +147,8 @@ screen=
 grep -qsx connected /sys/class/drm/renderD"$render"/device/drm/card*/card*-*/status && screen=1
 # Steps of 512 tokens hung our Radeon 780M, which draws the screen as well; steps of 128 ran. So take short ones there.
 [ -z "$screen" ] || export LM_UBATCH=${LM_UBATCH:-64}
+# ./elya-doom, started without this script, reads these: the same Radeon, the same care.
+printf 'export HIP_VISIBLE_DEVICES=%s SDL_FRAMEBUFFER_ACCELERATION=0%s\nunset CUDA_VISIBLE_DEVICES\n' "$card" "${LM_UBATCH:+ LM_UBATCH=\${LM_UBATCH:-$LM_UBATCH\}}" > build/start.env
 if [ ! -f build/radeon.ok ]; then
     if [ -n "$screen" ]; then
         echo "This Radeon also draws your screen. If it hangs, the driver resets it: windows can crash, and the whole PC can freeze."

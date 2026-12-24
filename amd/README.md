@@ -27,7 +27,7 @@ It works. On a desktop with a Ryzen 9 7900X and a Radeon RX 9060 XT she plays at
 
     amd/setup.sh  path/to/doom1.wad  path/to/chat-model.gguf
 
-The first time it finds your Radeon, fetches the matching llama.cpp (1.3 GB) and checks its checksum, compiles Doom's source code into weights together with your WAD, builds the engine, adds Doom to a copy of your chat model, and fetches her voice. Then it asks before it tries the Radeon, and starts the game. It never needs root. Later the same line just starts the game; after an update of this folder it first builds everything again.
+The first time it finds your Radeon, fetches the matching llama.cpp (1.3 GB) and checks its checksum, compiles Doom's source code into weights together with your WAD, builds the engine, adds Doom to a copy of your chat model, and fetches her voice. Then it asks before it tries the Radeon, and starts the game. It never needs root. Later the same line just starts the game, and so does `./elya-doom --elya`; after an update of this folder the long line first builds everything again.
 
 Then type what you want and press Enter: "grab that shotgun", "shoot the toaster", "find the exit". The panel at the bottom right shows what she is running on. Options for the game go at the end of the line; `./elya-doom --help` lists them. For a video of her (this needs `ffmpeg`, and about 1 MB for every second):
 
@@ -40,7 +40,7 @@ Then type what you want and press Enter: "grab that shotgun", "shoot the toaster
 - `VOICE=0 amd/setup.sh ...` leaves out her voice: she talks in subtitles.
 - `ROCM_DIR=/big/disk amd/setup.sh ...` puts llama.cpp somewhere else.
 - `LM_UBATCH=32 amd/setup.sh ...` gives the Radeon shorter jobs. (It is 64 tokens at a time if the Radeon draws your screen, otherwise 512.)
-- Without the Radeon you can play yourself: `PATH=$PWD/build/venv/bin:$PATH ./elya-doom --play --mute --doom $PWD/build/doom.safetensors`. She needs the Radeon: her goals come from her language half.
+- Without the Radeon you can play yourself: `./elya-doom --play --mute --doom $PWD/build/doom.safetensors`. She needs the Radeon: her goals come from her language half.
 
 Her hearing is not part of this folder: you type. The "hold F8 and talk" under the picture has nothing behind it here.
 
