@@ -159,6 +159,6 @@ if [ ! -f build/radeon.ok ]; then
     read -rp "Save your work, then press Enter to try the Radeon (Ctrl-C: not now). "
     # 3: it works, but its memory is full. She says so herself, and waits for room.
     python3 "$PWD/amd/try.py" "$lib" && touch build/radeon.ok || [ $? = 3 ] || die "ROCm finds no way to use this Radeon with your kernel, $(uname -r)." \
-        "Linux 6.12 up to 6.17.8 refuses some of them (gfx1102, gfx1103, gfx115x) a work queue: use 6.17.9 or later, on Ubuntu 6.17.0-14 or later."
+        "Linux 6.12 up to 6.17.8 refuses some of them (gfx1102, gfx1103, gfx115x) a work queue: use 6.17.9 or later (or 6.12.59 or later in that series), on Ubuntu 6.17.0-14 or later. gfx115x: see amd/README.md."
 fi
 exec ./elya-doom --elya "$@"

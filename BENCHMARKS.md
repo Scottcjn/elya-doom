@@ -4,8 +4,8 @@
 
 ## In short
 
-- **The complete 1993 Doom runs in the weights of a network, exactly, at 63 to 72 pictures a second on one processor core.** It takes live input.
-- **We are not the first to run Doom inside a transformer.** Monty Bichouna's [firebrand](https://nostalgia.dev/posts/running-doom-inside-a-transformer/) did it in October 2026: id Software's first demo from beginning to end, every picture right, in 111 CPU-hours. The same demo takes our network 78 seconds on one core, about 5,000 times less processor time. (His processor was a Ryzen 7 5800X, ours a Ryzen 7 8845HS.)
+- **The complete 1993 Doom runs in the weights of a network, exactly, at 63 to 88 pictures a second on one processor core.** It takes live input.
+- **We are not the first to run Doom inside a transformer.** Monty Bichouna's [firebrand](https://nostalgia.dev/posts/running-doom-inside-a-transformer/) did it in October 2026: id Software's first demo from beginning to end, every picture right, in 111 CPU-hours. The same demo takes our network 78 seconds on one core, about 5,000 times less processor time. (His processor was a Ryzen 7 5800X, ours a laptop's Ryzen 7 8845HS. A Ryzen 9 7900X needs 63 seconds.)
 - **As far as we have found, it is the only one that runs the complete game exactly and fast enough to play,** and the only one whose own model plays it. We searched until 24 December 2026. If you know another, tell us and we will correct this page.
 - **The same file holds an 8B chat model,** unchanged down to the last byte. It picks the targets, understands orders and talks, while a small trained net steers and shoots.
 - It took some special-purpose machinery to get there. See [What this is not](#what-this-is-not).
@@ -24,6 +24,8 @@ The shareware game, version 1.9, brings three recordings of its makers playing. 
 | 3 | 2,134 | 2,172 | 169,390,074 | 2,009,859,464 | 0 | 0 |
 | all | 10,996 | 11,110 | 842,087,463 | 10,298,778,012 | 0 | 1 |
 
+We ran all of this on two PCs, with the same result down to the last token.
+
 The one picture differs in one pixel. There Doom reads one byte past the end of a texture and shows whatever lies next to it in memory. That is a slip in the original, and what lies there is up to the computer. It does this in 28 more pictures of the three demos when the data file is read piece by piece, as the published source does it; the table counts the build that keeps the file in memory as one piece, as the network does.
 
 Our engine takes shortcuts, so we also did it the long way:
@@ -34,19 +36,27 @@ Our engine takes shortcuts, so we also did it the long way:
 
 ## How fast?
 
-Demo 1 on one core of a laptop's Ryzen 7 8845HS at full power, 5,064 pictures. (With the laptop saving power it is about 50 a second.)
+On one core, in the network:
+
+| | a laptop's Ryzen 7 8845HS | a desktop's Ryzen 9 7900X |
+|---|---|---|
+| **demo 1**, 5,064 pictures | 77 to 80 s: 63 to 66 pictures a second | 62.8 s: 81 pictures a second |
+| demo 2, 3,874 pictures | 54 to 57 s: 68 to 72 | 44.1 s: 88 |
+| demo 3, 2,172 pictures | 31 to 33 s: 66 to 70 | 25.3 s: 86 |
+
+(The laptop at full power; when it saves power it is about 50 a second. With AVX2 instead of AVX-512 it takes 73 s for demo 1.)
+
+Demo 1 in other ways, on the laptop:
 
 | | time | pictures a second |
 |---|---|---|
-| **in the network** | 77 to 80 s; 73 s with AVX2 instead of AVX-512 | 63 to 66; 69 |
-| in the network, demos 2 and 3 | 54 to 57 s; 31 to 33 s | 68 to 72; 66 to 70 |
 | the same machine code on a simple RISC-V emulator | 15.4 s | 330 |
 | Doom built by gcc, straight on the PC | 0.9 s | 5,600 |
-| in plain PyTorch on an RTX 4070 | 2 to 4 tokens a second | hours for a single one |
+| the network in plain PyTorch, on its RTX 4070 | 2 to 4 tokens a second | hours for a single one |
 
 So the network costs about five times as much as emulating the same program the ordinary way, and 85 times as much as simply running Doom.
 
-The whole game, with the chat model thinking and talking and the small net playing, runs at 61 to 62 pictures a second on an all-AMD PC: [amd/README.md](amd/README.md).
+The whole game, with the chat model thinking and talking and the small net playing, runs at 61 to 63 pictures a second on an all-AMD PC: [amd/README.md](amd/README.md).
 
 ## Before us
 
@@ -72,7 +82,7 @@ And in more detail:
 | [torchwright](https://ood.dev/posts/doom/) (Rob Porter, August 2026) | "Doom's renderer, not the complete game" | 97% of the pixels | 0.0004 pictures a second on a B200 | no | no, but it is a stock Phi-3 checkpoint |
 | [firebrand](https://nostalgia.dev/posts/running-doom-inside-a-transformer/) (Monty Bichouna, October 2026) | a RISC-V computer; the complete Doom is its prompt | yes, all 5,064 pictures of demo 1 | 111 CPU-hours for those (2.4 minutes of play) | a recorded demo | no |
 | [Qwenputer](https://divagr.com/blog/qwenputer) (Divyansh Agrawal, October 2026) and [Doom on it](https://github.com/Ad1tyaNarayana/qwenputer-doom) (Aditya Narayana) | a RISC-V computer; a Doom for microcontrollers | yes, one picture, 6,342,933 tokens | 24 to 51 minutes for that picture on an RTX 5070 Ti | no | yes, inside the layers of Qwen3.5-4B |
-| **this** (December 2026) | the complete Doom, compiled piece by piece | yes, all 11,110 pictures of three demos | 63 to 72 pictures a second on one core | yes: keyboard, the small net, or orders | yes, beside its layers |
+| **this** (December 2026) | the complete Doom, compiled piece by piece | yes, all 11,110 pictures of three demos | 63 to 88 pictures a second on one core | yes: keyboard, the small net, or orders | yes, beside its layers |
 
 Others have shown that programs can be compiled into weights at all, long before anybody tried Doom: [RASP](https://arxiv.org/abs/2106.06981), [Tracr](https://arxiv.org/abs/2301.05062), [looped transformers](https://arxiv.org/abs/2301.13196), [Percepta's transformer-vm](https://github.com/Percepta-Core/transformer-vm). [chipformer](https://github.com/divagr18/chipformer) plays small CHIP-8 games live with the same kind of arithmetic we use.
 
