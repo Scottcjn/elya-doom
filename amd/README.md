@@ -77,7 +77,8 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 | from your order to her voice | 0.8 s, one in ten over 1.25 s | the 31 of those orders that did not interrupt her. After half a second she has chosen what to say, the rest is her voice. Asked about her hardware she takes about 2 s: it is a long sentence |
 | thinking of six lines at once | 0.35 s, one in ten over 0.48 s | she writes six answers side by side and says the best one. 50 times in those games; when none of the six is good enough, she thinks again |
 | orders she understands | 98%, 684 of 696 | 232 sentences she had never seen, in three situations each |
-| from letting go of F8 to the words | 0 to 0.06 s | 144 spoken orders, fed in where the microphone's sound would come. The whole way from your voice to her move we have only measured on our laptop, with these same ears: 0.11 s typically, 18 orders |
+| from letting go of F8 to the words | 0 to 0.06 s | 144 spoken orders, fed in where the microphone's sound would come |
+| from letting go of F8 to her move | 0.06 s, one in ten over 0.18 s | 36 spoken orders in one game, by our synthetic voices, half of them with noise. Sometimes she has moved before the key is up; the slowest took 1.9 s. Her voice came after 0.8 s. 29 of the 36 arrived with every word that matters |
 | the Radeon | 32 to 35% busy, 51 to 55 watts | the driver's own counters, ten times a second, in those games |
 | the processor | 1.5 of its 24 threads, 1.6 GB of memory | the same games. The one without her voice: 1.25 threads and 1 GB |
 | the language half alone | reads 2,560 tokens a second, writes 61 | llama-bench, 512 tokens in and 128 out, average of three runs. In steps of 128 tokens it reads 2,169, in steps of 64 it reads 1,824. Six lines at once in the game's own engine: 211 tokens a second |
