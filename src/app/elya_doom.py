@@ -19,6 +19,7 @@ import os
 import queue
 import random
 import re
+import signal
 import struct
 import sys
 import threading
@@ -1237,6 +1238,7 @@ class App:
 
     def run(self):
         a, clock = self.a, pygame.time.Clock()
+        signal.signal(signal.SIGTERM, lambda *_: pygame.event.post(pygame.event.Event(pygame.QUIT)))  # closed from outside: the recording is finished first
         self.view, self.map_id, self.mapimg, self.booted, self.level_t, self.toured = None, (1, 1), None, 0, 0, False
         if a.play:
             self.who, self.typing = "you", None
@@ -1251,6 +1253,7 @@ class App:
                 time.sleep(.1)
         if a.record:
             self.air = OnAir(a.record, (W + PANEL, H + CHAT), RATE)
+            print(f"on air since {self.air.t0:.3f}", flush=True)
         if a.play or a.elya or a.cmd is not None:
             self.boot(*a.map, a.skill, a.cmd)
         script = [(int(m[1] or 0), float(m[2]), m[4], m[3] or "you") if (m := re.match(r"@(?:E1M(\d)\+)?([\d.]+)(?:/(\w+))? (.*)", s)) else (0, 0, s, "you") for s in a.say or []]

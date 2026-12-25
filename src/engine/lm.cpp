@@ -44,7 +44,7 @@ const char *lm_card()
 lm *lm_open(const char *path, int n_ctx, int ngl, float temp, float top_p, unsigned seed, const char *watch)
 {
     llama_log_set([](ggml_log_level l, const char *t, void *) { if (l >= GGML_LOG_LEVEL_ERROR) fputs(t, stderr); }, nullptr);
-    setenv("GPU_MAX_HW_QUEUES", "1", 0); // ROCm: with more of them, a Radeon with nothing to do stays at full clock and calls itself 100% busy
+    setenv("GPU_MAX_HW_QUEUES", "1", 0); // ROCm: with four of them, a Radeon with old firmware stays at full clock when it has nothing to do (amd/README.md)
     llama_backend_init();
     auto mp = llama_model_default_params();
     mp.n_gpu_layers = ngl;
