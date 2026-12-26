@@ -109,6 +109,8 @@ int lm_side(lm *l, int n, const int *which, const int *tok, int at, int *next)
 }
 void lm_join(lm *l) { for (int k = 1; k < SIDES; k++) llama_memory_seq_rm(llama_get_memory(l->c), k, -1, -1); } // forget them
 int lm_vocab(lm *l) { return llama_vocab_n_tokens(l->v); }
+int lm_bos(lm *l) { return llama_vocab_bos(l->v); }
+int lm_add_bos(lm *l) { return llama_vocab_get_add_bos(l->v); }
 int lm_past(lm *l) { return l->past; }
 void lm_rewind(lm *l, int to) { llama_memory_seq_rm(llama_get_memory(l->c), 0, to, -1); l->past = to; }
 int lm_tokenize(lm *l, const char *t, int *out, int cap, int special) { return llama_tokenize(l->v, t, strlen(t), out, cap, false, special); }

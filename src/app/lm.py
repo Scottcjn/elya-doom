@@ -24,7 +24,7 @@ class LM:
         L = self.L = C.CDLL(os.path.join(ROOT, "build", "liblm.so"))
         L.lm_open.restype = C.c_void_p
         L.lm_open.argtypes = [C.c_char_p, C.c_int, C.c_int, C.c_float, C.c_float, C.c_uint, C.c_char_p]
-        for f, a in (("lm_vocab", []), ("lm_past", []), ("lm_rewind", [C.c_int]), ("lm_next", []), ("lm_stop", [C.c_int]),
+        for f, a in (("lm_vocab", []), ("lm_bos", []), ("lm_add_bos", []), ("lm_past", []), ("lm_rewind", [C.c_int]), ("lm_next", []), ("lm_stop", [C.c_int]),
                      ("lm_tokenize", [C.c_char_p, C.c_void_p, C.c_int, C.c_int]), ("lm_feed", [C.c_void_p, C.c_int]),
                      ("lm_piece", [C.c_int, C.c_char_p, C.c_int]), ("lm_pick", [C.c_void_p, C.c_int, C.c_float, C.c_float]),
                      ("lm_width", []), ("lm_rows", [C.c_int, C.c_void_p, C.c_int]),
@@ -33,6 +33,7 @@ class LM:
         self.h = L.lm_open(path.encode(), n_ctx, ngl, temp, top_p, seed, " ".join(watch).encode())
         if not self.h:
             raise RuntimeError("cannot load " + path)
+        self.bos, self.add_bos = self.L.lm_bos(self.h), bool(self.L.lm_add_bos(self.h))
         self.n_ctx, self.have, self.watch = n_ctx, [], tuple(watch)
         self._b = C.create_string_buffer(256)
 

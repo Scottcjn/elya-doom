@@ -66,7 +66,8 @@ def clean(text, n=200):
 def lesson(lm, mode, n):
     """What she has read before anything happens: who she is, what she can do, and examples."""
     sys_, seed = (SYSTEM.format(n=n), SEED) if mode == "chat" else (PLAY, [(aloud(q), words_for(r, q) + " |" + r.split("|", 1)[1]) for q, r in PLAY_SEED])
-    return [128000] + lm.encode(f"<|im_start|>system\n{sys_}<|im_end|>\n" + "".join(f"<|im_start|>user\n{q}<|im_end|>\n<|im_start|>assistant\n{r}<|im_end|>\n" for q, r in seed))
+    start = [lm.bos] if lm.add_bos else []
+    return start + lm.encode(f"<|im_start|>system\n{sys_}<|im_end|>\n" + "".join(f"<|im_start|>user\n{q}<|im_end|>\n<|im_start|>assistant\n{r}<|im_end|>\n" for q, r in seed))
 
 
 class Taste:
@@ -434,7 +435,7 @@ class App:
         self.prev, self.shut, self.guns = {}, 0, []
         self.stood, self.nudge, self.mourned, self.let_go, self.pressed = (0, 0, 0), 0, False, 0, 0
         self.noted, self.noted_new, self.newsy, self.last_move = None, None, True, "SAME"
-        self.brain = os.path.expanduser(os.environ.get("ELYA_GGUF", "~/sophia-hermes/sophia-hermes-q4km.gguf")) if a.fast else a.model
+        self.brain = os.path.expanduser(os.environ.get("ELYA_GGUF", "~/sophianet/training/output/sophiacore-7b-q4_K_M.gguf")) if a.fast else a.model
         if a.fast and not os.path.exists(self.brain):
             sys.exit("--fast reads her language layers from the chat model itself. Say where it is: ELYA_GGUF=path/to/chat-model.gguf ./elya-doom --elya --fast")
         self.mind = None if a.mute else Mind(self.brain, len(fn), self.doom)
@@ -1143,7 +1144,7 @@ class App:
     def panel(self):
         s, x = self.screen, W + 12
         self.text("ONE MODEL" if self.a.fast else "ONE MODEL, ONE FILE", x, 8, GOLD, self.big)
-        self.text("thinks   8 billion weights", x, 34, DIM)
+        self.text("thinks   7 billion weights", x, 34, DIM)
         self.text(f"reflexes {self.doom.L.doom_reflex_size():,} weights, trained", x, 51, DIM)
         self.text(f"Doom     {len(self.doom.names):,} compiled experts", x, 68, DIM)
         g = self.gauge.now

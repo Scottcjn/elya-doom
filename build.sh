@@ -17,4 +17,4 @@ LL=${LLAMA_DIR:-$HOME/llama-coder}
 LB=${LLAMA_LIB:-$LL/build/bin}
 g++ -O2 -Wno-deprecated-declarations -shared -fPIC -o build/liblm.so src/engine/lm.cpp -I$LL/include -I$LL/ggml/include -L$LB -lllama -lggml -lggml-base -Wl,-rpath,$LB
 # Her language model with Doom's experts added to the same file.
-[ -n "${APART:-}" ] || python3 src/compiler/merge_gguf.py "${ELYA_GGUF:-$HOME/sophia-hermes/sophia-hermes-q4km.gguf}" build/doom.safetensors build/elya-doom.gguf
+[ -n "${APART:-}" ] || python3 src/compiler/merge_gguf.py "${ELYA_GGUF:-$HOME/sophianet/training/output/sophiacore-7b-q4_K_M.gguf}" build/doom.safetensors build/elya-doom.gguf

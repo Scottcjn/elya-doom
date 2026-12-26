@@ -1,13 +1,13 @@
 # What we measured, and what others did before us
 
-24 December 2026. Every number of ours can be repeated with the scripts named here. Every number of somebody else has a link.
+25 December 2026. Every number of ours can be repeated with the scripts named here. Every number of somebody else has a link.
 
 ## In short
 
 - **The complete 1993 Doom runs in the weights of a network, exactly, at 63 to 88 pictures a second on one processor core.** It takes live input.
 - **We are not the first to run Doom inside a transformer.** Monty Bichouna's [firebrand](https://nostalgia.dev/posts/running-doom-inside-a-transformer/) did it in October 2026: id Software's first demo from beginning to end, every picture right, in 111 CPU-hours. The same demo takes our network 78 seconds on one core, about 5,000 times less processor time. (His processor was a Ryzen 7 5800X, ours a laptop's Ryzen 7 8845HS. A Ryzen 9 7900X needs 63 seconds.)
 - **As far as we have found, it is the only one that runs the complete game exactly and fast enough to play,** and the only one whose own model plays it. We searched until 24 December 2026. If you know another, tell us and we will correct this page.
-- **The same file holds an 8B chat model,** unchanged down to the last byte. It picks the targets, understands orders and talks, while a small trained net steers and shoots.
+- **The same file holds SophiaCore 7B, our fine-tune of Qwen2.5-7B-Instruct (Apache-2.0),** unchanged down to the last byte. It picks the targets, understands orders and talks, while a small trained net steers and shoots. Timings below are from SophiaCore 7B unless marked as the earlier base; Doom's own weights and engine are the same.
 - It took some special-purpose machinery to get there. See [What this is not](#what-this-is-not).
 
 ## Is it really Doom?
@@ -56,11 +56,11 @@ Demo 1 in other ways, on the laptop:
 
 So the network costs about five times as much as emulating the same program the ordinary way, and 85 times as much as simply running Doom.
 
-The whole game, with the chat model thinking and talking and the small net playing, runs at 61 to 63 pictures a second on an all-AMD PC: [amd/README.md](amd/README.md).
+The whole game, with the chat model thinking and talking and the small net playing, runs at 63 pictures a second on average (median 67) on an all-AMD PC: [amd/README.md](amd/README.md).
 
 ## Before us
 
-At a glance, as of 24 December 2026:
+At a glance, as of 25 December 2026:
 
 | | GameNGen | Neural Doom | torchwright | firebrand | Qwenputer and Doom | **this** |
 |---|---|---|---|---|---|---|
@@ -116,11 +116,14 @@ A language model that decides while something faster acts is not our idea either
 
 | | |
 |---|---|
-| typed orders understood | 684 of 696: 232 sentences she had not been trained on, in three situations each (`src/check/order_test.py`) |
-| from the order to her move | 0.06 s typically, 0.17 s at most while she is in a level (50 orders in 23 minutes of play on the Radeon PC) |
-| from the order to her voice | 0.8 s typically |
+| typed orders understood | 229 of 232 on one try: 232 sentences she had not been trained on (`src/check/order_test.py --unseen --quick`, Radeon PC). 24 of 24 in the full in-game set |
+| her own decisions | 0.04 s typically, one in ten over 0.08 s; the slowest of 207 in a four-minute game took 0.14 s (Radeon PC) |
+| from the order to her move | 0.04 s typically, 0.17 s at most while she is in a level (26 orders in 150 seconds on the Radeon PC; two between levels took 0.74 and 1.98 s) |
+| from the order to her voice | about 0.75 s for a short line: 0.44 s to her first sentence, 0.31 s for the speech model; a sentence lasting 7.8 s took 1.31 s to make |
+| thinking of six lines at once | 174 tokens a second: 78 tokens in 0.45 s in the game's own engine (`tools/batch7b.py`) |
 | spoken orders that came through with every word that matters | 121 of 144: 92% of the clean ones, 58% when the noise was nearly as loud as the voice (`src/check/ears_test.py`, twelve synthetic voices) |
 | from letting go of the key to the words | 0.06 s at most, on four threads of the Ryzen 9 7900X |
+| from letting go of F8 to her move | 0.06 s typically, one in ten over 0.18 s (36 spoken orders, half with noise, on the earlier 8B base) |
 
 The sentences, for training and for the test, were written by language models, not by an audience. The two small recognizers for speech, Whisper and Parakeet, are not our work.
 
