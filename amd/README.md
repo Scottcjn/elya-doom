@@ -80,7 +80,7 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 | thinking of six lines at once | 174 tokens a second | she writes six answers side by side in the game's own engine, 78 tokens in 0.45 s, and says the best one |
 | orders she understands | 99%, 229 of 232 | 232 sentences she had never seen, one try each. 24 of 24 in the full in-game set |
 | from letting go of F8 to the words | 0 to 0.06 s | 144 spoken orders, fed in where the microphone's sound would come |
-| from letting go of F8 to her move | 0.06 s, one in ten over 0.18 s | 36 spoken orders in one game, by our synthetic voices, half of them with noise, on the earlier 8B base. Sometimes she has moved before the key is up; the slowest took 1.9 s. Her voice came after 0.8 s. 29 of the 36 arrived with every word that matters |
+| from letting go of F8 to her move | 0.04 s, one in ten over 0.17 s | 36 spoken orders in one game, by our synthetic voices, half of them with noise. Sometimes she has moved before the key is up; the slowest took 1.9 s. Her voice came after 0.66 s, one in ten over 1.05 s. 28 of the 36 arrived with every word that matters |
 | the Radeon | 20% busy, 36 watts, 5.1 GB of graphics memory | the driver's own counters, once a second after the first minute, in a four-minute game |
 | the processor | 1.25 of its 24 threads, 1.9 GB of memory | the same game. Highest moment: 4.7 threads, 5.0 GB |
 | the language half alone | reads 2,279 tokens a second, writes 61 | llama-server, a prompt of about 500 tokens and 128 written, median of five runs. With MES 0x8b, idle and after work: 2% busy, 31 MHz, 9.0 W, with four queues or one |

@@ -123,7 +123,7 @@ A language model that decides while something faster acts is not our idea either
 | thinking of six lines at once | 174 tokens a second: 78 tokens in 0.45 s in the game's own engine (`tools/batch7b.py`) |
 | spoken orders that came through with every word that matters | 121 of 144: 92% of the clean ones, 58% when the noise was nearly as loud as the voice (`src/check/ears_test.py`, twelve synthetic voices) |
 | from letting go of the key to the words | 0.06 s at most, on four threads of the Ryzen 9 7900X |
-| from letting go of F8 to her move | 0.06 s typically, one in ten over 0.18 s (36 spoken orders, half with noise, on the earlier 8B base) |
+| from letting go of F8 to her move | 0.04 s typically, one in ten over 0.17 s; her voice after 0.66 s (36 spoken orders in one game, half with noise) |
 
 The sentences, for training and for the test, were written by language models, not by an audience. The two small recognizers for speech, Whisper and Parakeet, are not our work.
 
