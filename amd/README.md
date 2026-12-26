@@ -69,7 +69,7 @@ Hold F8, talk, let go. The microphone is only open while you hold the key. What 
 
 ## Measured
 
-On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kernel 6.8 with AMD's own driver (amdgpu-dkms 6.12.12), MES firmware 0x8b. Nothing else was running, and there was no screen: the pictures were counted, not shown. The game rows are from 25 December 2026, with SophiaCore 7B (Qwen2.5-7B, 4.7 GB). Rows that depend on her earlier base, or that test only Doom and her ears, say so.
+On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kernel 6.8 with AMD's own driver (amdgpu-dkms 6.12.12), MES firmware 0x8b. Nothing else was running, and there was no screen: the pictures were counted, not shown. The game rows are from 25 and 26 December 2026, with SophiaCore 7B (Qwen2.5-7B, 4.7 GB). Rows that depend on her earlier base, or that test only Doom and her ears, say so.
 
 | what | result | how it was measured |
 |---|---|---|
