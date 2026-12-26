@@ -87,7 +87,7 @@ On that desktop: Ryzen 9 7900X, Radeon RX 9060 XT with 16 GB, Ubuntu 24.04, kern
 | Doom alone, first level | 66 pictures a second, with AVX2 only 68 | earlier runs, engine unchanged: as fast as it goes while she plays, three runs of 2,100 pictures each |
 | Doom alone, id Software's own three demos | 81, 88 and 86 pictures a second, 0 errors in 842 million tokens | `src/bench/demos.py`, one core, engine unchanged. id's levels take fewer tokens for a picture than ours. More in [BENCHMARKS.md](../BENCHMARKS.md) |
 | is it really Doom? | 55.6 million tokens, 0 mismatches | earlier run, engine unchanged: 500 pictures, compared after every token with a normal computer running the same program: every register, every byte. Once with AVX-512, once with AVX2 |
-| getting ready | 1 minute 38 seconds | earlier run with the 8B base: `APART=1 BUILD_ONLY=1 amd/setup.sh` in a fresh copy of this folder: with the downloads and her voice, but with a finished `build/doom.elf` and without a copy of the chat model. It took 2.4 GB of disk |
+| getting ready | 1 minute 38 seconds | `APART=1 BUILD_ONLY=1 amd/setup.sh` in a fresh copy of this folder: with the downloads and her voice, but with a finished `build/doom.elf` and without a copy of the chat model. It took 2.5 GB of disk |
 
 ## What to know before you start
 
